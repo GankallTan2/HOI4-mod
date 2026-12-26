@@ -18,7 +18,9 @@
 - [x] 只读遥测（工作集/私有字节/CPU 时间）
 - [x] 构建脚本与单元测试
 
-## Phase 2 — 热点发现与首批并行模块（未开始）
+## Phase 2 — 热点发现与首批并行模块（进行中）
+
+已完成：profiler 标记映射（见 `docs/PHASE2_HOTSPOTS.md`）、只读主线程 RIP 采样器（v0.2.0，`Sampling=1`，输出 `hoi4_mt_profile.csv`）与离线归因脚本 `tools/profile_report.py`。
 
 这一阶段需要反汇编 + 运行期采样，无法凭空猜地址。
 

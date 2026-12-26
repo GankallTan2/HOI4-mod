@@ -11,6 +11,10 @@ struct Config {
   bool telemetry = false;
   int telemetry_interval_ms = 5000;
   bool verbose = true;
+  // Read-only main-thread RIP sampling profiler
+  bool sampling = true;
+  int sample_interval_ms = 10;
+  int profile_flush_ms = 10000;
 };
 
 Config load_config(const std::wstring& path);

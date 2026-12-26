@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(hoi4_mt VERSION 0.1.0 LANGUAGES CXX)
+project(hoi4_mt VERSION 0.2.0 LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -22,6 +22,7 @@ add_library(hoi4_mt SHARED
   src/dllmain.cpp
   src/proxy.cpp
   src/telemetry.cpp
+  src/sampler.cpp
   ${MT_CORE_SOURCES}
 )
 set_target_properties(hoi4_mt PROPERTIES
@@ -47,6 +48,7 @@ add_executable(hoi4_mt_tests
   src/log.cpp
   src/thread_pool.cpp
   src/detour.cpp
+  src/sampler.cpp
 )
 target_include_directories(hoi4_mt_tests PRIVATE src)
 target_compile_options(hoi4_mt_tests PRIVATE /W4 /permissive- /utf-8 /EHsc /Od)

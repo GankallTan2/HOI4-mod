@@ -46,6 +46,14 @@
 
 ## 下一步
 
-1. 给 v0.1 底座加"只读计时钩子"（进入/退出记录 TSC，写 `hoi4_mt_profile.log`），不改任何游戏状态。
-2. 用真实存档跑 1936 一局 30 天 + 一次大战，按标记汇总耗时与调用次数。
+1. [已完成 v0.2.0] 只读主线程 RIP 采样器：DLL 在游戏目录生成 `hoi4_mt_profile.csv`（每 10ms 采样，10s 原子落盘）。
+2. 用真实存档跑一局（建议 10 分钟以上，含一次战争动员/战斗），把 `hoi4_mt_profile.csv` 用 `python tools/profile_report.py` 归因到函数与标记。
 3. 选一个热点做并行化试点；必须先通过影子校验（原/新结果逐项对比）与固定种子 30 天存档一致性，才允许默认开启。
+
+## 采样分析使用方式（v0.2.0）
+
+1. 把 `dist/version.dll`、`dist/hoi4_mt.ini`（默认 `Sampling=1`）放在 `hoi4.exe` 同目录。
+2. 启动游戏正常玩一段时间（建议至少 5–10 分钟，覆盖日常推进与战斗），退出。
+3. 游戏目录会出现 `hoi4_mt.log` 与 `hoi4_mt_profile.csv`。
+4. 运行 `python tools/profile_report.py "<游戏目录>\hoi4_mt_profile.csv"` 得到按函数汇总的采样占比表。
+5. 注意：采样器只读取主线程 RIP，不修改任何游戏状态；只会带来极小的 Suspend/Resume 开销。

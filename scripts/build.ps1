@@ -43,7 +43,7 @@ try {
 
   Write-Host '[1/3] building dist\version.dll ...'
   & cl @flags /LD '/Fo:out\dll\' '/Fe:out\dll\version.dll' `
-    src\dllmain.cpp src\proxy.cpp src\telemetry.cpp src\log.cpp src\config.cpp `
+    src\dllmain.cpp src\proxy.cpp src\telemetry.cpp src\sampler.cpp src\log.cpp src\config.cpp `
     src\fingerprint.cpp src\thread_pool.cpp src\detour.cpp `
     /link psapi.lib '/OUT:out\dll\version.dll' '/IMPLIB:out\dll\version.lib' | Out-Null
   if ($LASTEXITCODE -ne 0) { throw 'DLL build failed' }
@@ -51,7 +51,7 @@ try {
   Write-Host '[2/3] building tests ...'
   & cl @flags /Od /MT '/Fo:out\test\' '/Fe:out\test\hoi4_mt_tests.exe' `
     tests\test_main.cpp src\config.cpp src\fingerprint.cpp src\log.cpp `
-    src\thread_pool.cpp src\detour.cpp /link psapi.lib | Out-Null
+    src\thread_pool.cpp src\detour.cpp src\sampler.cpp /link psapi.lib | Out-Null
   if ($LASTEXITCODE -ne 0) { throw 'test build failed' }
 
   New-Item -ItemType Directory -Force (Join-Path $root 'dist'), (Join-Path $root 'build') | Out-Null

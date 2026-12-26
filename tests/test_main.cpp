@@ -1,3 +1,5 @@
+#include <windows.h>
+
 #include <atomic>
 #include <cstdio>
 #include <fstream>
@@ -7,6 +9,7 @@
 #include "config.h"
 #include "detour.h"
 #include "fingerprint.h"
+#include "sampler.h"
 #include "thread_pool.h"
 
 using AddFn = int (*)(int, int);
@@ -71,6 +74,32 @@ int main() {
     if (mt::get_fingerprint(nullptr, fp)) return fail("fingerprint null");
     if (mt::matches_hoi4(mt::Fingerprint{})) return fail("fingerprint match zero");
     std::printf("PASS: fingerprint\n");
+  }
+
+  // --- sampler ---
+  {
+    wchar_t tmp[MAX_PATH] = {};
+    GetTempPathW(MAX_PATH, tmp);
+    const std::wstring csv = std::wstring(tmp) + L"hoi4_mt_test_profile.csv";
+    DeleteFileW(csv.c_str());
+    mt::Sampler s;
+    s.start(GetCurrentThreadId(), reinterpret_cast<uintptr_t>(GetModuleHandleW(nullptr)), csv, 5, 1000);
+    volatile unsigned long long spin = 1;
+    const ULONGLONG t0 = GetTickCount64();
+    while (GetTickCount64() - t0 < 400) spin = spin * 1664525ull + 1013904223ull;
+    s.stop();
+    std::ifstream in(csv);
+    std::string head;
+    std::getline(in, head);
+    int rows = 0;
+    std::string line;
+    while (std::getline(in, line)) if (!line.empty()) ++rows;
+    DeleteFileW(csv.c_str());
+    if (head != "rva,count" || rows < 1) {
+      std::printf("sampler head=%s rows=%d\n", head.c_str(), rows);
+      return fail("sampler");
+    }
+    std::printf("PASS: sampler\n");
   }
 
   // --- detour ---

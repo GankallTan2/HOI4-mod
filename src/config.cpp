@@ -59,6 +59,12 @@ Config load_config(const std::wstring& path) {
         cfg.telemetry_interval_ms = std::clamp(std::stoi(val), 500, 600000);
       } else if (key == "verbose") {
         cfg.verbose = (val == "1" || lower(val) == "true");
+      } else if (key == "sampling") {
+        cfg.sampling = (val == "1" || lower(val) == "true");
+      } else if (key == "sampleintervalms") {
+        cfg.sample_interval_ms = std::clamp(std::stoi(val), 1, 1000);
+      } else if (key == "profileflushms") {
+        cfg.profile_flush_ms = std::clamp(std::stoi(val), 1000, 600000);
       }
     } catch (...) {
       // ignore malformed value

@@ -10,6 +10,7 @@
 #include "config.h"
 #include "fingerprint.h"
 #include "log.h"
+#include "sampler.h"
 #include "telemetry.h"
 #include "thread_pool.h"
 #include "version.h"
@@ -18,6 +19,8 @@ namespace {
 
 std::unique_ptr<mt::ThreadPool> g_pool;
 mt::Telemetry g_telemetry;
+mt::Sampler g_sampler;
+std::atomic<DWORD> g_main_thread_id{0};
 std::atomic<bool> g_stopping{false};
 HANDLE g_init_thread = nullptr;
 
@@ -116,7 +119,19 @@ DWORD WINAPI init_thread(LPVOID) {
     mt::Log::instance().info("telemetry disabled (set Telemetry=1 in hoi4_mt.ini to enable)");
   }
 
-  mt::Log::instance().info("engine parallel modules: none enabled in v0.1 (framework build only)");
+  if (cfg.sampling) {
+    g_sampler.start(g_main_thread_id.load(), reinterpret_cast<uintptr_t>(self),
+                    dir + L"\\hoi4_mt_profile.csv", cfg.sample_interval_ms, cfg.profile_flush_ms);
+    char sline[160];
+    std::snprintf(sline, sizeof(sline), "sampler started main_tid=%lu interval=%dms flush=%dms -> hoi4_mt_profile.csv",
+                  static_cast<unsigned long>(g_main_thread_id.load()), cfg.sample_interval_ms,
+                  cfg.profile_flush_ms);
+    mt::Log::instance().info(sline);
+  } else {
+    mt::Log::instance().info("sampler disabled (set Sampling=1 to enable)");
+  }
+
+  mt::Log::instance().info("engine parallel modules: none enabled in v0.2 (profiling build)");
   return 0;
 }
 
@@ -125,12 +140,14 @@ DWORD WINAPI init_thread(LPVOID) {
 BOOL APIENTRY DllMain(HMODULE module, DWORD reason, LPVOID reserved) {
   if (reason == DLL_PROCESS_ATTACH) {
     DisableThreadLibraryCalls(module);
+    g_main_thread_id.store(GetCurrentThreadId());
     g_init_thread = CreateThread(nullptr, 0, init_thread, nullptr, 0, nullptr);
   } else if (reason == DLL_PROCESS_DETACH) {
     g_stopping.store(true);
     if (reserved == nullptr) {
       // Explicit unload: join worker threads cleanly.
       g_telemetry.stop();
+      g_sampler.stop();
       g_pool.reset();
     }
     if (g_init_thread) {

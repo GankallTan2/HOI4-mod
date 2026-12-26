@@ -1,0 +1,2882 @@
+[
+ {
+  "func_rva": "0x3760",
+  "size": 67098,
+  "markers": "Agency.Instant;Audio.PlayEffect;PostEffectVolumes.Default"
+ },
+ {
+  "func_rva": "0x194ab0",
+  "size": 29313,
+  "markers": ".txt;common/acclimatation.txt;common/combat_tactics.txt;common/custom_map_modes.txt;common/script_enums.txt;interface/messagetypes.txt;messagetypes_custom.txt"
+ },
+ {
+  "func_rva": "0x1fbd10",
+  "size": 16127,
+  "markers": "AssignCommand.IsValid()"
+ },
+ {
+  "func_rva": "0xe46a70",
+  "size": 12075,
+  "markers": "interface/rightclickmenu.gui"
+ },
+ {
+  "func_rva": "0x13c3c00",
+  "size": 11910,
+  "markers": "..................................;logs/scripted_ai.log"
+ },
+ {
+  "func_rva": "0x210e6d0",
+  "size": 11691,
+  "markers": ".log;gfx/CK2_icon.bmp;if.pdx;localisation/languages.yml;previewer_assets.zip;settings.txt;userdir.txt"
+ },
+ {
+  "func_rva": "0x1bad380",
+  "size": 11680,
+  "markers": "%.0f%%"
+ },
+ {
+  "func_rva": "0x156f5a0",
+  "size": 11416,
+  "markers": ".log;Min.W"
+ },
+ {
+  "func_rva": "0x1890f60",
+  "size": 11270,
+  "markers": "0.1.1.1"
+ },
+ {
+  "func_rva": "0x2cee90",
+  "size": 11223,
+  "markers": ".png;.txt"
+ },
+ {
+  "func_rva": "0x2393090",
+  "size": 11057,
+  "markers": "gfx/models/test_object.mesh"
+ },
+ {
+  "func_rva": "0x723f00",
+  "size": 9015,
+  "markers": "country.calc_modifier"
+ },
+ {
+  "func_rva": "0x58f090",
+  "size": 9010,
+  "markers": "-+0123456789."
+ },
+ {
+  "func_rva": "0x1567c60",
+  "size": 8486,
+  "markers": "!_pOrdersGroup->GetAssignedRailwayGuns().IsEmpty();OpenList.IsEmpty()"
+ },
+ {
+  "func_rva": "0x20f3170",
+  "size": 8117,
+  "markers": "DistVol:%.2f"
+ },
+ {
+  "func_rva": "0xe35540",
+  "size": 7827,
+  "markers": ".hoi4;interface/core.gui;interface/landcombat.gui;interface/more_interface.gui;interface/outliner.gui;interface/papacy.gui;interface/railway_gun.gui;interface/unitpanel.gui"
+ },
+ {
+  "func_rva": "0x24a74e0",
+  "size": 7819,
+  "markers": "DriverVersion.HighPart:;DriverVersion.LowPart:;dxgi.dll"
+ },
+ {
+  "func_rva": "0x1240a0",
+  "size": 7565,
+  "markers": ".log"
+ },
+ {
+  "func_rva": "0x13b7930",
+  "size": 7518,
+  "markers": ".txt;IGNRD."
+ },
+ {
+  "func_rva": "0x126810",
+  "size": 7435,
+  "markers": "scenario_testing.run_all_tests"
+ },
+ {
+  "func_rva": "0x128680",
+  "size": 7412,
+  "markers": ".dds;.gfx;.gui;.txt;.yml;autotestsettings.txt;localisation/languages.yml;script_documentation.json;settings.txt"
+ },
+ {
+  "func_rva": "0xf91ac0",
+  "size": 7400,
+  "markers": "U.Count;U.Prod.;U.Wanted;logs/metrics/global_metrics.log;logs/test.log"
+ },
+ {
+  "func_rva": "0x23144b0",
+  "size": 7324,
+  "markers": ".fnt;.tga"
+ },
+ {
+  "func_rva": "0x1899a0",
+  "size": 7180,
+  "markers": ".gfx;gfx/cursors/add_units.cur;gfx/cursors/assign_air.ani;gfx/cursors/attach_air.cur;gfx/cursors/attack_move.ani;gfx/cursors/brush.cur;gfx/cursors/brush_delete.cur;gfx/cursors/brush_detach.cur;gfx/cursors/brush_detach_disabled.ico;gfx/cursors/brush_front.cur;gfx/cursors/brush_move.cur;gfx/cursors/build_buildings.ani;gfx/cursors/busy.ani;gfx/cursors/cant_move.cur;gfx/cursors/chain_move.cur;gfx/cursors/chain_move_naval.cur;gfx/cursors/change_government_cursor.cur;gfx/cursors/dragselect.ani;gfx/cursors/embark.cur;gfx/cursors/liberate_state_cursor.cur;gfx/cursors/move_to_enemy_province.ani;gfx/cursors/normal.cur;gfx/cursors/observe_country.cur;gfx/cursors/operatives_boost_ideology.cur;gfx/cursors/operatives_build_intel_network.cur;gfx/cursors/operatives_control_trade.cur;gfx/cursors/operatives_counter_intelligence.cur;gfx/cursors/operatives_diplomatic_pressure.cur;gfx/cursors/operatives_propaganda.cur;gfx/cursors/operatives_quiet_intel_network.cur;gfx/cursors/operatives_root_out_resistance.cur;gfx/cursors/ping_defensive.cur;gfx/cursors/ping_offensive.cur;gfx/cursors/puppet_state_cursor.cur;gfx/cursors/select_hint.ani;gfx/cursors/selected.cur;gfx/cursors/take_state_cursor.cur"
+ },
+ {
+  "func_rva": "0x130ccb0",
+  "size": 7067,
+  "markers": "gfx/FX/border.lua;gfx/FX/pdxmap.lua;gfx/FX/pdxwater.lua;gfx/FX/river.lua;gfx/FX/sky.lua;gfx/FX/strait.lua;gfx/FX/tree.lua"
+ },
+ {
+  "func_rva": "0xb54840",
+  "size": 6887,
+  "markers": "common/alerts.txt"
+ },
+ {
+  "func_rva": "0x2108860",
+  "size": 6732,
+  "markers": ".asset;ApplicationUtils.Update"
+ },
+ {
+  "func_rva": "0x18ee250",
+  "size": 6429,
+  "markers": "!ParentSplits.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1f3890",
+  "size": 6424,
+  "markers": "gamestate.yearly"
+ },
+ {
+  "func_rva": "0xfa5cd0",
+  "size": 6097,
+  "markers": "common/weather.txt"
+ },
+ {
+  "func_rva": "0x1eb200",
+  "size": 6009,
+  "markers": "country.daily_parallel;country.post_daily_parallel;daily.occupation_update;daily.strategic_region_update;gamestate.daily;state.daily_parallel;states.daily;tech_share.daily"
+ },
+ {
+  "func_rva": "0x1bf4ac0",
+  "size": 5982,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x72a840",
+  "size": 5917,
+  "markers": "SurrenderRecipient.IsValid()"
+ },
+ {
+  "func_rva": "0xe3a6a0",
+  "size": 5907,
+  "markers": ".hoi4;.log;.zip"
+ },
+ {
+  "func_rva": "0x2111a40",
+  "size": 5858,
+  "markers": ".gfx;.gui;gfx/FX/pdxmesh.lua;gfx/cursors/normal.cur"
+ },
+ {
+  "func_rva": "0x137c540",
+  "size": 5616,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1bfc3b0",
+  "size": 5534,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xa5e130",
+  "size": 5245,
+  "markers": "Recipient.IsValid()"
+ },
+ {
+  "func_rva": "0x1b98f50",
+  "size": 5223,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1f55f0",
+  "size": 4834,
+  "markers": "gamestate.hourly"
+ },
+ {
+  "func_rva": "0x1b91040",
+  "size": 4563,
+  "markers": "Effect."
+ },
+ {
+  "func_rva": "0x1ba0a10",
+  "size": 4539,
+  "markers": "%.2f"
+ },
+ {
+  "func_rva": "0xddbec0",
+  "size": 4426,
+  "markers": "!_CurrentPath.IsEmpty()"
+ },
+ {
+  "func_rva": "0x214d700",
+  "size": 4399,
+  "markers": "h%i.%i"
+ },
+ {
+  "func_rva": "0x36b500",
+  "size": 4384,
+  "markers": "OwnerTag.IsValid()"
+ },
+ {
+  "func_rva": "0x10e7220",
+  "size": 4278,
+  "markers": "LandFortTemplate.IsValid();NavalFortTemplate.IsValid()"
+ },
+ {
+  "func_rva": "0x1596270",
+  "size": 4258,
+  "markers": "GER."
+ },
+ {
+  "func_rva": "0x1c6b010",
+  "size": 4228,
+  "markers": "Params._LastDelivery.IsDate();Params._pState->GetDefinition().GetDraft().CalcIsValid()"
+ },
+ {
+  "func_rva": "0x1141230",
+  "size": 4167,
+  "markers": "%.3f"
+ },
+ {
+  "func_rva": "0xb0d110",
+  "size": 4048,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x12f4290",
+  "size": 4033,
+  "markers": "_%d.dds;gfx/models/supply/railroad.dds;map/terrain/RiverSurface_diffuse_%d.dds;map/terrain/RiverSurface_normal_%d.dds;map/terrain/atlas%d.dds;map/terrain/atlas_normal%d.dds;map/terrain/citylights_rgb_snowmask_a_%d.dds;map/terrain/colormap_water_%d.dds;map/terrain/fow_noise_%d.dds;map/terrain/ice_noise_%d.dds;map/terrain/mud_diffuse_rgb_gloss_a_%d.bmp;map/terrain/mud_normal_rgb_spec_a_%d.dds;map/terrain/underwater_terrain_%d.dds"
+ },
+ {
+  "func_rva": "0x16f93b0",
+  "size": 3861,
+  "markers": "map/unitstacks.txt"
+ },
+ {
+  "func_rva": "0x76b40",
+  "size": 3568,
+  "markers": "InternationalMarket.AddSubsidyForTags;InternationalMarket.AddSubsidyForTrigger;InternationalMarket.Dev.SetMarketRequestAutomation;InternationalMarket.ReleaseFromMarketStockpile;InternationalMarket.ReserveToMarketStockpile;InternationalMarket.SetPriceLevel"
+ },
+ {
+  "func_rva": "0x1706df0",
+  "size": 3559,
+  "markers": "Path._Found"
+ },
+ {
+  "func_rva": "0x21a5913",
+  "size": 3538,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengl\\SDL_render_gl.c"
+ },
+ {
+  "func_rva": "0x1ecf80",
+  "size": 3526,
+  "markers": "Command.IsValid()"
+ },
+ {
+  "func_rva": "0x1e7830",
+  "size": 3504,
+  "markers": "_MajorCountries.IsEmpty()"
+ },
+ {
+  "func_rva": "0x211b4f0",
+  "size": 3448,
+  "markers": "gfx/interface/flagmap.dds"
+ },
+ {
+  "func_rva": "0xa450e0",
+  "size": 3413,
+  "markers": "Archetype.IsArchetype()"
+ },
+ {
+  "func_rva": "0x26e370",
+  "size": 3394,
+  "markers": "_operative_assignment.log"
+ },
+ {
+  "func_rva": "0x12f3590",
+  "size": 3313,
+  "markers": "map/terrain/RiverSurface_masks.dds;map/terrain/fow_rgb_waterspec_a.dds;map/terrain/ice_diffuse.dds;map/terrain/lean1.dds;map/terrain/lean2.dds;map/terrain/naval_dominance_fx.dds;map/terrain/reflection.dds;map/terrain/reflection_land_unit.dds;map/terrain/strait.dds"
+ },
+ {
+  "func_rva": "0x1b80d10",
+  "size": 3211,
+  "markers": "%.3f"
+ },
+ {
+  "func_rva": "0x2297cd0",
+  "size": 3160,
+  "markers": "found."
+ },
+ {
+  "func_rva": "0x20eac60",
+  "size": 3157,
+  "markers": "%s/ugc_%llu.mod;.zip"
+ },
+ {
+  "func_rva": "0x28f790",
+  "size": 3121,
+  "markers": "logs/profiler.log"
+ },
+ {
+  "func_rva": "0x1d68a20",
+  "size": 3077,
+  "markers": "interface/credits.txt"
+ },
+ {
+  "func_rva": "0x241e150",
+  "size": 3075,
+  "markers": "/meta.yml"
+ },
+ {
+  "func_rva": "0xba6ae0",
+  "size": 3074,
+  "markers": "gfx/FX/mapname.lua;gfx/FX/shadowblur.lua;gfx/maparrows/maparrows.txt"
+ },
+ {
+  "func_rva": "0xe45ad0",
+  "size": 3071,
+  "markers": ".png"
+ },
+ {
+  "func_rva": "0x372bb0",
+  "size": 3051,
+  "markers": ".dds"
+ },
+ {
+  "func_rva": "0x21aaa7f",
+  "size": 3041,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0x22928d0",
+  "size": 3036,
+  "markers": ".log"
+ },
+ {
+  "func_rva": "0x22b2300",
+  "size": 3032,
+  "markers": "gfx/FX/buttonstate.lua"
+ },
+ {
+  "func_rva": "0x22bc590",
+  "size": 2969,
+  "markers": ".csv"
+ },
+ {
+  "func_rva": "0x1bf63b0",
+  "size": 2945,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x7307f0",
+  "size": 2915,
+  "markers": "army.daily;country.daily;country.queued_events;fleets.daily;railway_guns.daily;trade_influence.daily"
+ },
+ {
+  "func_rva": "0xbff440",
+  "size": 2913,
+  "markers": "politics.daily"
+ },
+ {
+  "func_rva": "0xec1fb0",
+  "size": 2884,
+  "markers": "!OutLosers.IsEmpty();!OutWinners.IsEmpty()"
+ },
+ {
+  "func_rva": "0xac9b00",
+  "size": 2876,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x133a830",
+  "size": 2873,
+  "markers": "!TraitName.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1c1e190",
+  "size": 2869,
+  "markers": ".txt;map/weatherpositions.txt"
+ },
+ {
+  "func_rva": "0x24299e0",
+  "size": 2734,
+  "markers": ".csv;.yml"
+ },
+ {
+  "func_rva": "0x22bd130",
+  "size": 2734,
+  "markers": ".csv"
+ },
+ {
+  "func_rva": "0x15e7de0",
+  "size": 2712,
+  "markers": ".cache;.fixed.csv;.old"
+ },
+ {
+  "func_rva": "0x1d60900",
+  "size": 2642,
+  "markers": ".dds;gfx/loadingscreens/load_5.dds"
+ },
+ {
+  "func_rva": "0x2398b0",
+  "size": 2624,
+  "markers": "C:\\mnt\\external_libs2\\boost_1_84_0\\boost/uuid/detail/random_provider_bcrypt.ipp;logs/timer_dump_%s.txt"
+ },
+ {
+  "func_rva": "0x2293e90",
+  "size": 2615,
+  "markers": ".temp"
+ },
+ {
+  "func_rva": "0xb92710",
+  "size": 2523,
+  "markers": "interface/rightclickmenu.gui"
+ },
+ {
+  "func_rva": "0x6b0740",
+  "size": 2518,
+  "markers": "focusweight.daily"
+ },
+ {
+  "func_rva": "0x1c33530",
+  "size": 2503,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x18e1360",
+  "size": 2481,
+  "markers": "!AttachOrderSplits.IsEmpty()"
+ },
+ {
+  "func_rva": "0x18b820",
+  "size": 2474,
+  "markers": ".gfx;.gui;core_bare_minimum.gfx;load_screen.gfx;load_screen.gui"
+ },
+ {
+  "func_rva": "0x230e780",
+  "size": 2463,
+  "markers": "gfx/FX/particle.lua"
+ },
+ {
+  "func_rva": "0x1b7e9f0",
+  "size": 2450,
+  "markers": "%.1f"
+ },
+ {
+  "func_rva": "0x1389710",
+  "size": 2446,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x16f8a20",
+  "size": 2443,
+  "markers": "map/unitstacks.txt"
+ },
+ {
+  "func_rva": "0x1092380",
+  "size": 2344,
+  "markers": "gfx/FX/bloom.lua;gfx/FX/downsample.lua;gfx/FX/downsample_luminance.lua;gfx/FX/restorescene.lua"
+ },
+ {
+  "func_rva": "0x2e96f0",
+  "size": 2335,
+  "markers": "nationalfocus.daily"
+ },
+ {
+  "func_rva": "0x224b120",
+  "size": 2327,
+  "markers": "%*s%.*s"
+ },
+ {
+  "func_rva": "0xedd490",
+  "size": 2315,
+  "markers": "production.daily_serial"
+ },
+ {
+  "func_rva": "0x2117700",
+  "size": 2309,
+  "markers": ".mp4;ffmpeg.exe"
+ },
+ {
+  "func_rva": "0x1a917f0",
+  "size": 2255,
+  "markers": "Giver.IsValid();Negotiator.IsValid();Taker.IsValid()"
+ },
+ {
+  "func_rva": "0x22e0080",
+  "size": 2234,
+  "markers": ".dds;.tga"
+ },
+ {
+  "func_rva": "0x2574f30",
+  "size": 2220,
+  "markers": "()$^.*+?[]|\\-{},:=!"
+ },
+ {
+  "func_rva": "0x66c890",
+  "size": 2218,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xfd66d0",
+  "size": 2187,
+  "markers": "INVA.;PARA."
+ },
+ {
+  "func_rva": "0x24e1450",
+  "size": 2127,
+  "markers": "1.6.16"
+ },
+ {
+  "func_rva": "0x241d4a0",
+  "size": 2122,
+  "markers": "/binaries/CrashReporter.exe"
+ },
+ {
+  "func_rva": "0xb8e9a0",
+  "size": 2114,
+  "markers": ".html;index.html"
+ },
+ {
+  "func_rva": "0xac6070",
+  "size": 2112,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb08150",
+  "size": 2106,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2113330",
+  "size": 2092,
+  "markers": ".anim;.mesh;.particle"
+ },
+ {
+  "func_rva": "0x1b89960",
+  "size": 2085,
+  "markers": "%.1f"
+ },
+ {
+  "func_rva": "0xec34e0",
+  "size": 2068,
+  "markers": "MainLoser.IsValid();MainWinner.IsValid()"
+ },
+ {
+  "func_rva": "0x22b9a20",
+  "size": 2067,
+  "markers": ".yml"
+ },
+ {
+  "func_rva": "0x22c0dc0",
+  "size": 2055,
+  "markers": ".zip"
+ },
+ {
+  "func_rva": "0x23bc80",
+  "size": 2045,
+  "markers": "01234567890.+-"
+ },
+ {
+  "func_rva": "0xaa7f80",
+  "size": 2034,
+  "markers": "steam_api64.dll"
+ },
+ {
+  "func_rva": "0xda4700",
+  "size": 2028,
+  "markers": "diplomacy.daily"
+ },
+ {
+  "func_rva": "0x12a530",
+  "size": 2024,
+  "markers": ".dlc;if.pdx"
+ },
+ {
+  "func_rva": "0xbfc7a0",
+  "size": 2013,
+  "markers": "_Country.GetCountry().IsHumanControlled()"
+ },
+ {
+  "func_rva": "0x21c5150",
+  "size": 1973,
+  "markers": "d3dcompiler_43.dll;d3dcompiler_46.dll;d3dcompiler_47.dll;libEGL.dll;libGLES_CM.dll;libGLESv1_CM.dll;libGLESv2.dll"
+ },
+ {
+  "func_rva": "0x24a9570",
+  "size": 1948,
+  "markers": "d3d9.dll"
+ },
+ {
+  "func_rva": "0x1a92850",
+  "size": 1927,
+  "markers": "Giver.IsValid();Negotiator.IsValid();Taker.IsValid()"
+ },
+ {
+  "func_rva": "0x1a920c0",
+  "size": 1926,
+  "markers": "Giver.IsValid();Negotiator.IsValid();Taker.IsValid()"
+ },
+ {
+  "func_rva": "0xbbf870",
+  "size": 1916,
+  "markers": "interface.tick"
+ },
+ {
+  "func_rva": "0x25668c0",
+  "size": 1883,
+  "markers": "/.svn"
+ },
+ {
+  "func_rva": "0x20ec3a0",
+  "size": 1876,
+  "markers": ".dlc"
+ },
+ {
+  "func_rva": "0xb04870",
+  "size": 1861,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x240e340",
+  "size": 1822,
+  "markers": ".asset"
+ },
+ {
+  "func_rva": "0x123760",
+  "size": 1821,
+  "markers": "https://submit.backtrace.io/paradoxinteractive/d471cf2c782c894388d6cfc9b0d222f9b77d2300dfa0b809fe122f54df702eeb/minidump;logs/code_revisions.log"
+ },
+ {
+  "func_rva": "0x1b93900",
+  "size": 1804,
+  "markers": "%.1f"
+ },
+ {
+  "func_rva": "0x76430",
+  "size": 1803,
+  "markers": "IndustrialOrganisation.AddFunds;IndustrialOrganisation.AddSize;IndustrialOrganisation.AddTaskCapacity;mio.AddFunds;mio.AddSize;mio.AddTaskCapacity"
+ },
+ {
+  "func_rva": "0x16eae50",
+  "size": 1796,
+  "markers": "gfx/FX/buttonstate.shader"
+ },
+ {
+  "func_rva": "0xe5ffd0",
+  "size": 1788,
+  "markers": "RequestedEquipment.IsAllPositiveNotAllZero()"
+ },
+ {
+  "func_rva": "0x21a81b8",
+  "size": 1764,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengl\\SDL_render_gl.c"
+ },
+ {
+  "func_rva": "0x227d7ff",
+  "size": 1752,
+  "markers": "%.*f;%.3E;,%.*f;,%.3E;,(%.*f);,(%.3E)"
+ },
+ {
+  "func_rva": "0xfc01d0",
+  "size": 1750,
+  "markers": "pClaim->_Claimant.IsValid()"
+ },
+ {
+  "func_rva": "0x22e36e0",
+  "size": 1727,
+  "markers": ".log;logs/%scksm_members_%i%s.log"
+ },
+ {
+  "func_rva": "0x1f9910",
+  "size": 1716,
+  "markers": "gamestate.monthly"
+ },
+ {
+  "func_rva": "0xc56fb3",
+  "size": 1705,
+  "markers": "pProvince->GetTemplate().IsSea()"
+ },
+ {
+  "func_rva": "0xad9c80",
+  "size": 1681,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xddeb14",
+  "size": 1666,
+  "markers": "_DetachedParent.IsValid()"
+ },
+ {
+  "func_rva": "0xb0ebe0",
+  "size": 1661,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1f86d50",
+  "size": 1643,
+  "markers": ".dds"
+ },
+ {
+  "func_rva": "0xc435b0",
+  "size": 1634,
+  "markers": "UnassignRailwayGunsCommand.IsValid()"
+ },
+ {
+  "func_rva": "0x137e080",
+  "size": 1567,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x24207b0",
+  "size": 1566,
+  "markers": "/exception.txt;/minidump.dmp;/screenshot.bmp"
+ },
+ {
+  "func_rva": "0x16638b0",
+  "size": 1527,
+  "markers": "TaskForces.GetHeadData().GetPtr()->IsRepairing();TaskForces.GetHeadData().IsValid()"
+ },
+ {
+  "func_rva": "0x16579b0",
+  "size": 1523,
+  "markers": "EquipmentType.IsAir()"
+ },
+ {
+  "func_rva": "0x1c00f70",
+  "size": 1518,
+  "markers": "map/railways.txt"
+ },
+ {
+  "func_rva": "0x21a9d40",
+  "size": 1512,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0x13dcd00",
+  "size": 1507,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x229c430",
+  "size": 1502,
+  "markers": ".asset"
+ },
+ {
+  "func_rva": "0x24e1f10",
+  "size": 1479,
+  "markers": "1.6.16"
+ },
+ {
+  "func_rva": "0x246fc40",
+  "size": 1461,
+  "markers": "%u.%u.%u.%u:%i"
+ },
+ {
+  "func_rva": "0xca8cc0",
+  "size": 1457,
+  "markers": "Pools.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1a97e90",
+  "size": 1457,
+  "markers": "!HumanWinnerParticipants.IsEmpty()"
+ },
+ {
+  "func_rva": "0xdbbf10",
+  "size": 1453,
+  "markers": "_TaskForces.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1b96660",
+  "size": 1450,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1b8a190",
+  "size": 1433,
+  "markers": "%.1f"
+ },
+ {
+  "func_rva": "0x2db640",
+  "size": 1429,
+  "markers": "%.2X"
+ },
+ {
+  "func_rva": "0xbfbd80",
+  "size": 1421,
+  "markers": "_Country.GetCountry().IsHumanControlled()"
+ },
+ {
+  "func_rva": "0x2494da0",
+  "size": 1415,
+  "markers": ".dds;.tga"
+ },
+ {
+  "func_rva": "0x2197f40",
+  "size": 1395,
+  "markers": "combase.dll"
+ },
+ {
+  "func_rva": "0xf08b30",
+  "size": 1392,
+  "markers": "map/railways.txt"
+ },
+ {
+  "func_rva": "0xa8e150",
+  "size": 1369,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x7657c0",
+  "size": 1363,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb921b0",
+  "size": 1350,
+  "markers": ".png"
+ },
+ {
+  "func_rva": "0x1a819d0",
+  "size": 1349,
+  "markers": "Negotiator.IsValid()"
+ },
+ {
+  "func_rva": "0xe45560",
+  "size": 1320,
+  "markers": ".png"
+ },
+ {
+  "func_rva": "0x1f13740",
+  "size": 1309,
+  "markers": "DeleteCommand.IsValid()"
+ },
+ {
+  "func_rva": "0xd19050",
+  "size": 1308,
+  "markers": "resources.daily"
+ },
+ {
+  "func_rva": "0x2b3d00",
+  "size": 1307,
+  "markers": ".dot"
+ },
+ {
+  "func_rva": "0x1195e30",
+  "size": 1281,
+  "markers": "Command.IsValid()"
+ },
+ {
+  "func_rva": "0x1cfe9f0",
+  "size": 1276,
+  "markers": "Spline._Valid"
+ },
+ {
+  "func_rva": "0x22bb520",
+  "size": 1273,
+  "markers": "_out.csv"
+ },
+ {
+  "func_rva": "0x21ad640",
+  "size": 1268,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0x6b81b0",
+  "size": 1263,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2e5450",
+  "size": 1262,
+  "markers": "@c.@;ta.@"
+ },
+ {
+  "func_rva": "0x111efd0",
+  "size": 1261,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xa25b70",
+  "size": 1255,
+  "markers": "State.IsImpassable()"
+ },
+ {
+  "func_rva": "0x16633c0",
+  "size": 1250,
+  "markers": "TaskForces.GetHeadData().GetPtr()->IsReinforcing();TaskForces.GetHeadData().IsValid()"
+ },
+ {
+  "func_rva": "0x1155e50",
+  "size": 1247,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xf3da10",
+  "size": 1230,
+  "markers": "map/supply_nodes.txt"
+ },
+ {
+  "func_rva": "0xa47f50",
+  "size": 1225,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1662cd0",
+  "size": 1222,
+  "markers": "TaskForces.GetHeadData().GetPtr()->IsMovingToRefit();TaskForces.GetHeadData().IsValid()"
+ },
+ {
+  "func_rva": "0x15bce10",
+  "size": 1219,
+  "markers": "Giver.IsValid();Negotiator.IsValid();Taker.IsValid()"
+ },
+ {
+  "func_rva": "0x21a8d70",
+  "size": 1201,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengl\\SDL_render_gl.c"
+ },
+ {
+  "func_rva": "0x657670",
+  "size": 1199,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2138490",
+  "size": 1170,
+  "markers": "SHCORE.DLL;USER32.DLL"
+ },
+ {
+  "func_rva": "0x10d9120",
+  "size": 1167,
+  "markers": "!SortedArmyIndices.IsEmpty()"
+ },
+ {
+  "func_rva": "0xaf5d00",
+  "size": 1149,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1658070",
+  "size": 1132,
+  "markers": "SubUnitDef.IsAir()"
+ },
+ {
+  "func_rva": "0xcbfb40",
+  "size": 1130,
+  "markers": "pCarrierBase.GetPtr()"
+ },
+ {
+  "func_rva": "0x1b41f00",
+  "size": 1129,
+  "markers": "_MarketPurchaseRequestRef.IsValid()"
+ },
+ {
+  "func_rva": "0xff00c9",
+  "size": 1115,
+  "markers": "PoolUnitDefinition.IsValid()"
+ },
+ {
+  "func_rva": "0x12b6b10",
+  "size": 1113,
+  "markers": "Node._pAirDropOrigin"
+ },
+ {
+  "func_rva": "0xcb1100",
+  "size": 1100,
+  "markers": "airmanager.daily"
+ },
+ {
+  "func_rva": "0x12d4490",
+  "size": 1100,
+  "markers": ".tga"
+ },
+ {
+  "func_rva": "0x782320",
+  "size": 1086,
+  "markers": "Decision.UpdateTargetedDecisions"
+ },
+ {
+  "func_rva": "0xa17690",
+  "size": 1078,
+  "markers": "division_names.update"
+ },
+ {
+  "func_rva": "0x2ed990",
+  "size": 1072,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2041780",
+  "size": 1055,
+  "markers": "https://store.steampowered.com/app/;https://store.steampowered.com/app/1877010/?utm_source=ig-hoi&utm_medium=ig&utm_content=banner&utm_campaign=hoisu_hoi_572610123_ste_brpr"
+ },
+ {
+  "func_rva": "0xa949d0",
+  "size": 1047,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x122840",
+  "size": 1043,
+  "markers": "userdir.txt"
+ },
+ {
+  "func_rva": "0x12d4010",
+  "size": 1033,
+  "markers": ".tga"
+ },
+ {
+  "func_rva": "0x18e2d0",
+  "size": 1031,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x21a7d5c",
+  "size": 1030,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengl\\SDL_render_gl.c"
+ },
+ {
+  "func_rva": "0x2c5d70",
+  "size": 1006,
+  "markers": ".log"
+ },
+ {
+  "func_rva": "0x2c5980",
+  "size": 1004,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xa5bf20",
+  "size": 999,
+  "markers": "CEventManager.AddEventsToFire"
+ },
+ {
+  "func_rva": "0x206750",
+  "size": 988,
+  "markers": "Tag.IsValid()"
+ },
+ {
+  "func_rva": "0x2121930",
+  "size": 981,
+  "markers": "history.txt"
+ },
+ {
+  "func_rva": "0x189070",
+  "size": 978,
+  "markers": ".bmp;.dds;.png;.tga"
+ },
+ {
+  "func_rva": "0x1261f0",
+  "size": 963,
+  "markers": ".dds"
+ },
+ {
+  "func_rva": "0x25c4d3c",
+  "size": 963,
+  "markers": "%.0Lf"
+ },
+ {
+  "func_rva": "0x25c54a8",
+  "size": 963,
+  "markers": "%.0Lf"
+ },
+ {
+  "func_rva": "0xd0cec0",
+  "size": 962,
+  "markers": "adjacency.tick"
+ },
+ {
+  "func_rva": "0x249b4d0",
+  "size": 957,
+  "markers": ".tga"
+ },
+ {
+  "func_rva": "0x1bb2200",
+  "size": 956,
+  "markers": "%.3f"
+ },
+ {
+  "func_rva": "0xae3340",
+  "size": 954,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x21a9580",
+  "size": 946,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengl\\SDL_render_gl.c"
+ },
+ {
+  "func_rva": "0x15e30d0",
+  "size": 943,
+  "markers": "career_profile/social.pr"
+ },
+ {
+  "func_rva": "0x74c740",
+  "size": 935,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb1b110",
+  "size": 935,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x25c4994",
+  "size": 934,
+  "markers": "%.0Lf"
+ },
+ {
+  "func_rva": "0x779920",
+  "size": 930,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2239800",
+  "size": 922,
+  "markers": "imgui.ini;imgui_log.txt"
+ },
+ {
+  "func_rva": "0x36c620",
+  "size": 921,
+  "markers": "_pLeader->GetID().IsNull()"
+ },
+ {
+  "func_rva": "0x131b0f0",
+  "size": 920,
+  "markers": "gfx/FX/lut_blender.lua"
+ },
+ {
+  "func_rva": "0x240b22b",
+  "size": 920,
+  "markers": "*https://msdl.microsoft.com/download/symbols;;SRV*c:\\websymbols*https://msdl.microsoft.com/download/symbols;"
+ },
+ {
+  "func_rva": "0xb28d00",
+  "size": 919,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x25cc0a8",
+  "size": 908,
+  "markers": "%.0Lf"
+ },
+ {
+  "func_rva": "0x1527f70",
+  "size": 906,
+  "markers": ".hoi4"
+ },
+ {
+  "func_rva": "0xb1b4c0",
+  "size": 903,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2359ac0",
+  "size": 901,
+  "markers": "gfx/FX/text.lua"
+ },
+ {
+  "func_rva": "0xc13970",
+  "size": 897,
+  "markers": "logs/gametimer_%04d%02d%02d_%02d%02d%02d.tsv"
+ },
+ {
+  "func_rva": "0x2089c0",
+  "size": 896,
+  "markers": "gamestate.weekly"
+ },
+ {
+  "func_rva": "0x17f380",
+  "size": 889,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1c00c00",
+  "size": 876,
+  "markers": "map/supply_nodes.txt"
+ },
+ {
+  "func_rva": "0x254cbd0",
+  "size": 874,
+  "markers": "%s%lld.%0.5d"
+ },
+ {
+  "func_rva": "0x15bcaa0",
+  "size": 868,
+  "markers": "Giver.IsValid();Negotiator.IsValid();Taker.IsValid()"
+ },
+ {
+  "func_rva": "0x249ba00",
+  "size": 860,
+  "markers": ".bin"
+ },
+ {
+  "func_rva": "0x20dd890",
+  "size": 859,
+  "markers": "CAICore.update_parallel"
+ },
+ {
+  "func_rva": "0xb411d0",
+  "size": 858,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x262090",
+  "size": 857,
+  "markers": ".log"
+ },
+ {
+  "func_rva": "0x2e4860",
+  "size": 856,
+  "markers": "@c.@;ta.@"
+ },
+ {
+  "func_rva": "0xbc4890",
+  "size": 855,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x2359760",
+  "size": 852,
+  "markers": "gfx/FX/simple.lua"
+ },
+ {
+  "func_rva": "0xb1adc0",
+  "size": 846,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1ed12a0",
+  "size": 844,
+  "markers": "_CountryForFlag.IsValid()"
+ },
+ {
+  "func_rva": "0x1499300",
+  "size": 842,
+  "markers": "_CollaboratedCountriesArray.IsEmpty();_CollaborationsOnUs.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1527c10",
+  "size": 839,
+  "markers": ".hoi4"
+ },
+ {
+  "func_rva": "0x21a9230",
+  "size": 834,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengl\\SDL_render_gl.c"
+ },
+ {
+  "func_rva": "0x1e75040",
+  "size": 833,
+  "markers": ".hoi4"
+ },
+ {
+  "func_rva": "0x25edfd4",
+  "size": 829,
+  "markers": "cmd.exe"
+ },
+ {
+  "func_rva": "0x20e5fd0",
+  "size": 828,
+  "markers": "%s/ugc_%llu.mod"
+ },
+ {
+  "func_rva": "0x18fba80",
+  "size": 820,
+  "markers": "_Conference.IsValid()"
+ },
+ {
+  "func_rva": "0x20ecb00",
+  "size": 814,
+  "markers": ".mod"
+ },
+ {
+  "func_rva": "0x240aa80",
+  "size": 807,
+  "markers": ".local;dbghelp.dll"
+ },
+ {
+  "func_rva": "0x202a80",
+  "size": 807,
+  "markers": "C:\\mnt\\external_libs2\\boost_1_84_0\\boost/uuid/detail/random_provider_bcrypt.ipp"
+ },
+ {
+  "func_rva": "0x20c5380",
+  "size": 797,
+  "markers": "_MarketEquipmentData.has_value()"
+ },
+ {
+  "func_rva": "0x66a140",
+  "size": 793,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1264c10",
+  "size": 792,
+  "markers": "OccupiedCountry.IsValid()"
+ },
+ {
+  "func_rva": "0x2dc8c0",
+  "size": 789,
+  "markers": "[json.exception."
+ },
+ {
+  "func_rva": "0xaeb410",
+  "size": 772,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xf915c0",
+  "size": 771,
+  "markers": ".log"
+ },
+ {
+  "func_rva": "0x1c2eaf0",
+  "size": 770,
+  "markers": "Archetype.IsArchetype()"
+ },
+ {
+  "func_rva": "0x1a8d006",
+  "size": 768,
+  "markers": "!State.GetProvinces().IsEmpty()"
+ },
+ {
+  "func_rva": "0x236b830",
+  "size": 767,
+  "markers": "1.2.3"
+ },
+ {
+  "func_rva": "0x10d8e20",
+  "size": 765,
+  "markers": "!SortedArmyIndices.IsEmpty()"
+ },
+ {
+  "func_rva": "0x227ed60",
+  "size": 764,
+  "markers": "%02d:%02d:%02d.%03d;%d:%02d:%02d.%03d%s;:%02d.%03d"
+ },
+ {
+  "func_rva": "0x1cfdcc3",
+  "size": 763,
+  "markers": "CachedInfo._pRailway"
+ },
+ {
+  "func_rva": "0x1d0d310",
+  "size": 758,
+  "markers": ".dds"
+ },
+ {
+  "func_rva": "0xb6d4a0",
+  "size": 756,
+  "markers": "!Name.IsEmpty()"
+ },
+ {
+  "func_rva": "0x17f1a20",
+  "size": 755,
+  "markers": "!IncomingActionRef.IsNull()"
+ },
+ {
+  "func_rva": "0xbc5700",
+  "size": 752,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x655580",
+  "size": 737,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x655870",
+  "size": 737,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xaa7680",
+  "size": 737,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2352c90",
+  "size": 730,
+  "markers": "gfx/FX/DebugLines.lua"
+ },
+ {
+  "func_rva": "0x2f1890",
+  "size": 727,
+  "markers": "ha.@"
+ },
+ {
+  "func_rva": "0x15dcec0",
+  "size": 720,
+  "markers": "_ActorTag.IsValid()"
+ },
+ {
+  "func_rva": "0xc6ca90",
+  "size": 712,
+  "markers": "leaders.daily"
+ },
+ {
+  "func_rva": "0x236afc0",
+  "size": 706,
+  "markers": "1.2.3"
+ },
+ {
+  "func_rva": "0x669030",
+  "size": 701,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1b92730",
+  "size": 699,
+  "markers": "Effect."
+ },
+ {
+  "func_rva": "0xbf0ae0",
+  "size": 694,
+  "markers": "_ForeignTemplateTag.IsValid()"
+ },
+ {
+  "func_rva": "0xa5cef0",
+  "size": 690,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1aa4520",
+  "size": 684,
+  "markers": "Destination.GetTemplate().IsLand()"
+ },
+ {
+  "func_rva": "0x6bd290",
+  "size": 677,
+  "markers": "Overlord.GetCountryTag().IsValid()"
+ },
+ {
+  "func_rva": "0x11e2690",
+  "size": 677,
+  "markers": "SetManufacturerCommand.IsValid()"
+ },
+ {
+  "func_rva": "0x2261282",
+  "size": 664,
+  "markers": "%.*s"
+ },
+ {
+  "func_rva": "0x6c08a0",
+  "size": 659,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x19d9c30",
+  "size": 655,
+  "markers": "!_AirWingsRefs.IsEmpty()"
+ },
+ {
+  "func_rva": "0x14044f0",
+  "size": 654,
+  "markers": "Command.IsValid()"
+ },
+ {
+  "func_rva": "0x24e0803",
+  "size": 653,
+  "markers": "http://ns.adobe.com/xap/1.0/"
+ },
+ {
+  "func_rva": "0xa19430",
+  "size": 652,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x2091fd0",
+  "size": 645,
+  "markers": ".tga"
+ },
+ {
+  "func_rva": "0x229e860",
+  "size": 643,
+  "markers": "localization_ignore_tags.txt;usedcharacters.txt"
+ },
+ {
+  "func_rva": "0x2224b60",
+  "size": 642,
+  "markers": "%.14g"
+ },
+ {
+  "func_rva": "0x1a1b9b0",
+  "size": 640,
+  "markers": "_DivisionCap.IsSet()"
+ },
+ {
+  "func_rva": "0xb17490",
+  "size": 637,
+  "markers": "%d;%.2f;%.2f;%.2f;%s"
+ },
+ {
+  "func_rva": "0x235a010",
+  "size": 636,
+  "markers": "%s.TextDisable;%s.TextDown;%s.TextOver;%s.TextUp"
+ },
+ {
+  "func_rva": "0x222e320",
+  "size": 630,
+  "markers": "^$*+?.([%-"
+ },
+ {
+  "func_rva": "0x22a1f80",
+  "size": 629,
+  "markers": "continue_game.json"
+ },
+ {
+  "func_rva": "0x231acb0",
+  "size": 627,
+  "markers": "gfx/FX/DebugTexture.lua"
+ },
+ {
+  "func_rva": "0xbbc130",
+  "size": 624,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xacea80",
+  "size": 624,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x22ec9c0",
+  "size": 622,
+  "markers": "pdx_settings.txt"
+ },
+ {
+  "func_rva": "0xbbc6a0",
+  "size": 620,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x22ebf90",
+  "size": 618,
+  "markers": "pdx_settings.txt"
+ },
+ {
+  "func_rva": "0x23e32a0",
+  "size": 616,
+  "markers": "gfx/FX/circularprogressbar.shader"
+ },
+ {
+  "func_rva": "0x24f5200",
+  "size": 615,
+  "markers": "1.6.16"
+ },
+ {
+  "func_rva": "0x1652400",
+  "size": 614,
+  "markers": "gfx/models/supply/railroad.shader"
+ },
+ {
+  "func_rva": "0x1040ce0",
+  "size": 606,
+  "markers": "!pRandomProvince->GetTemplate().IsLand()"
+ },
+ {
+  "func_rva": "0x1faa30",
+  "size": 606,
+  "markers": "CGameState.ProcessDeferredTargetedDecisions"
+ },
+ {
+  "func_rva": "0x22b0dd0",
+  "size": 599,
+  "markers": "gfx/FX/buttonstate.lua"
+ },
+ {
+  "func_rva": "0x18ccb90",
+  "size": 594,
+  "markers": "_OperativeEntries.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1997f30",
+  "size": 594,
+  "markers": "!State.GetProvinces().IsEmpty()"
+ },
+ {
+  "func_rva": "0x24e1cb0",
+  "size": 591,
+  "markers": "XML:com.adobe.xmp"
+ },
+ {
+  "func_rva": "0x2607d70",
+  "size": 590,
+  "markers": ".com"
+ },
+ {
+  "func_rva": "0x22a25e0",
+  "size": 583,
+  "markers": "continue_game.json;continue_game.temp"
+ },
+ {
+  "func_rva": "0x241f340",
+  "size": 579,
+  "markers": "%s/meta.yml"
+ },
+ {
+  "func_rva": "0x1149910",
+  "size": 579,
+  "markers": "ai_theatres.daily"
+ },
+ {
+  "func_rva": "0x21ad3e8",
+  "size": 575,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0x24e2590",
+  "size": 573,
+  "markers": "XML:com.adobe.xmp"
+ },
+ {
+  "func_rva": "0x218a40c",
+  "size": 572,
+  "markers": "CINTLGNT.IME;MSSCIPYA.IME;MSTCIPHA.IME;PINTLGNT.IME;TINTLGNT.IME"
+ },
+ {
+  "func_rva": "0x219ad5a",
+  "size": 572,
+  "markers": "combase.dll"
+ },
+ {
+  "func_rva": "0x2280c07",
+  "size": 571,
+  "markers": "%.3f"
+ },
+ {
+  "func_rva": "0x21ae7a0",
+  "size": 570,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0x22b0b90",
+  "size": 568,
+  "markers": "gfx/FX/buttonstate.lua"
+ },
+ {
+  "func_rva": "0x21a67f3",
+  "size": 565,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengl\\SDL_render_gl.c"
+ },
+ {
+  "func_rva": "0x745d30",
+  "size": 560,
+  "markers": "country.delayed_events"
+ },
+ {
+  "func_rva": "0x1414180",
+  "size": 551,
+  "markers": "logistics.postdailythreaded"
+ },
+ {
+  "func_rva": "0x6681a0",
+  "size": 551,
+  "markers": ".dds"
+ },
+ {
+  "func_rva": "0x16631a0",
+  "size": 544,
+  "markers": "TaskForces.GetHeadData().GetPtr()->CanCancelRefitting();TaskForces.GetHeadData().GetPtr()->IsRefitting();TaskForces.GetHeadData().IsValid()"
+ },
+ {
+  "func_rva": "0x20e6310",
+  "size": 541,
+  "markers": "dlc_load.json"
+ },
+ {
+  "func_rva": "0x21564e0",
+  "size": 540,
+  "markers": "DS4Windows.exe;InputMapper.exe"
+ },
+ {
+  "func_rva": "0x1a52f60",
+  "size": 539,
+  "markers": "wasd_camera.txt"
+ },
+ {
+  "func_rva": "0xb96130",
+  "size": 535,
+  "markers": ".dds"
+ },
+ {
+  "func_rva": "0xbfbb27",
+  "size": 529,
+  "markers": "_Country.GetCountry().IsHumanControlled()"
+ },
+ {
+  "func_rva": "0x2152440",
+  "size": 526,
+  "markers": "0x%.4X/0x%.4X=;0x%.4x/0x%.4x="
+ },
+ {
+  "func_rva": "0x2198740",
+  "size": 526,
+  "markers": "0x%.4X/0x%.4X=;0x%.4x/0x%.4x="
+ },
+ {
+  "func_rva": "0x2475b20",
+  "size": 525,
+  "markers": "1.0.0.0"
+ },
+ {
+  "func_rva": "0x1e2b28",
+  "size": 520,
+  "markers": "Tag.IsValid()"
+ },
+ {
+  "func_rva": "0x14e8a00",
+  "size": 517,
+  "markers": "!EquipmentToTransfer.IsAnyNegative()"
+ },
+ {
+  "func_rva": "0x14e9350",
+  "size": 517,
+  "markers": "!EquipmentToTransfer.IsAnyNegative()"
+ },
+ {
+  "func_rva": "0x1662230",
+  "size": 517,
+  "markers": "TaskForces.GetHeadData().GetPtr()->IsRefitting();TaskForces.GetHeadData().IsValid()"
+ },
+ {
+  "func_rva": "0x769f30",
+  "size": 517,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x257bc20",
+  "size": 516,
+  "markers": "()$^.*+?[]|\\-{},:=!"
+ },
+ {
+  "func_rva": "0xd76ba0",
+  "size": 511,
+  "markers": "deployment.daily"
+ },
+ {
+  "func_rva": "0xb13420",
+  "size": 507,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x230d990",
+  "size": 505,
+  "markers": "gfx/FX/buttonstate.lua"
+ },
+ {
+  "func_rva": "0x1a337b0",
+  "size": 502,
+  "markers": ".csv"
+ },
+ {
+  "func_rva": "0x20d3cd0",
+  "size": 497,
+  "markers": "!_Countries.IsEmpty()"
+ },
+ {
+  "func_rva": "0x23ed470",
+  "size": 491,
+  "markers": "gfx/FX/color.lua"
+ },
+ {
+  "func_rva": "0x2e4e80",
+  "size": 490,
+  "markers": "0e.@;@f.@"
+ },
+ {
+  "func_rva": "0x23ed060",
+  "size": 485,
+  "markers": "gfx/FX/buttonstate.lua"
+ },
+ {
+  "func_rva": "0x2b8c50",
+  "size": 483,
+  "markers": "PostingCountry.GetCountry().GetAI()->IsCommandsAllowed()"
+ },
+ {
+  "func_rva": "0x136d2e0",
+  "size": 481,
+  "markers": "interface/rightclickmenu.gui"
+ },
+ {
+  "func_rva": "0x22ae400",
+  "size": 478,
+  "markers": ".gfx"
+ },
+ {
+  "func_rva": "0x779710",
+  "size": 477,
+  "markers": "decision.hourly"
+ },
+ {
+  "func_rva": "0x11d74c0",
+  "size": 472,
+  "markers": "_ProductionLine.IsValid()"
+ },
+ {
+  "func_rva": "0x11d8140",
+  "size": 472,
+  "markers": "_ProductionLine.IsValid()"
+ },
+ {
+  "func_rva": "0x25a4240",
+  "size": 468,
+  "markers": "userenv.dll"
+ },
+ {
+  "func_rva": "0x2230a40",
+  "size": 468,
+  "markers": ".\\?.dll;!\\?.dll;!\\loadall.dll;.\\?.lua;!\\lua\\?.lua;!\\lua\\?\\init.lua;!\\?.lua;!\\?\\init.lua"
+ },
+ {
+  "func_rva": "0x20ef0d0",
+  "size": 466,
+  "markers": "tweakergui_assets.zip"
+ },
+ {
+  "func_rva": "0x26f3c0",
+  "size": 466,
+  "markers": "Error."
+ },
+ {
+  "func_rva": "0xb0b9e0",
+  "size": 463,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xa94800",
+  "size": 460,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xd08e90",
+  "size": 448,
+  "markers": "pNewExchange->GetOwnerTag().IsValid()"
+ },
+ {
+  "func_rva": "0x2359e50",
+  "size": 445,
+  "markers": "%s.Disable;%s.Down;%s.Over;%s.Up"
+ },
+ {
+  "func_rva": "0xadd910",
+  "size": 444,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x21ae580",
+  "size": 444,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0xbc4f20",
+  "size": 442,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x1cfefed",
+  "size": 440,
+  "markers": "CachedInfo._pRailway"
+ },
+ {
+  "func_rva": "0x165a7c0",
+  "size": 439,
+  "markers": "EquipmentType.IsAir()"
+ },
+ {
+  "func_rva": "0xbc0f50",
+  "size": 431,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x70b4c0",
+  "size": 429,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb27680",
+  "size": 427,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x241cf70",
+  "size": 421,
+  "markers": "%s/%s/%s%04d%02d%02d_%02d%02d%02d.dmp"
+ },
+ {
+  "func_rva": "0x19ba210",
+  "size": 417,
+  "markers": "/settings.txt"
+ },
+ {
+  "func_rva": "0xa86f20",
+  "size": 411,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xad71e0",
+  "size": 408,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x22be0f0",
+  "size": 408,
+  "markers": ".yml"
+ },
+ {
+  "func_rva": "0x14e8fd0",
+  "size": 407,
+  "markers": "!Sunk.IsAnyNegative()"
+ },
+ {
+  "func_rva": "0xb164d0",
+  "size": 399,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xa53ad0",
+  "size": 398,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xac02a0",
+  "size": 398,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb4ab60",
+  "size": 398,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x249c3d0",
+  "size": 398,
+  "markers": ".bin"
+ },
+ {
+  "func_rva": "0xbc2990",
+  "size": 397,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x2193f20",
+  "size": 395,
+  "markers": "sdlaudio-in.raw;sdlaudio.raw"
+ },
+ {
+  "func_rva": "0x65c460",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x663160",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x66fba0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x678870",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x680bb0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x690b90",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x690d20",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x690eb0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x6c60a0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x6d0600",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x6f49f0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x6f6dc0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x6f6f50",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x6f9740",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x769220",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xa06b00",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xa8b590",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb0c2b0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb184a0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb1cbf0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb2d630",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb30da0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0xb38ce0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x14680b0",
+  "size": 395,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x583d30",
+  "size": 388,
+  "markers": "Character.IsValid()"
+ },
+ {
+  "func_rva": "0xeb4c4c",
+  "size": 386,
+  "markers": "!OutLosers.IsEmpty();!OutWinners.IsEmpty()"
+ },
+ {
+  "func_rva": "0x2243c00",
+  "size": 377,
+  "markers": "%*s%.*s"
+ },
+ {
+  "func_rva": "0x18fd490",
+  "size": 375,
+  "markers": "_Conference.IsValid()"
+ },
+ {
+  "func_rva": "0x2190100",
+  "size": 375,
+  "markers": "OPENGL32.DLL"
+ },
+ {
+  "func_rva": "0xbc4330",
+  "size": 373,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x22e8500",
+  "size": 369,
+  "markers": "%.3u;%u.%.1s%s;%u.%.2s%s;%u.%.3s%s;%u.%.4s%s"
+ },
+ {
+  "func_rva": "0xe38a30",
+  "size": 369,
+  "markers": ".log"
+ },
+ {
+  "func_rva": "0xd0e830",
+  "size": 362,
+  "markers": "resources.daily"
+ },
+ {
+  "func_rva": "0x756b60",
+  "size": 358,
+  "markers": "_CoreStates.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1e997c",
+  "size": 351,
+  "markers": "Parameters._pType"
+ },
+ {
+  "func_rva": "0x17b420",
+  "size": 350,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x11d76a0",
+  "size": 346,
+  "markers": "_ProductionLine.IsValid()"
+ },
+ {
+  "func_rva": "0x11d8320",
+  "size": 346,
+  "markers": "_ProductionLine.IsValid()"
+ },
+ {
+  "func_rva": "0x11d7360",
+  "size": 344,
+  "markers": "_ProductionLine.IsValid()"
+ },
+ {
+  "func_rva": "0x11d7fe0",
+  "size": 344,
+  "markers": "_ProductionLine.IsValid()"
+ },
+ {
+  "func_rva": "0xbc41e0",
+  "size": 335,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbc4740",
+  "size": 335,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x2556c00",
+  "size": 334,
+  "markers": "[%H:%M:%S."
+ },
+ {
+  "func_rva": "0xf771b0",
+  "size": 333,
+  "markers": "theatremanager.endbundle"
+ },
+ {
+  "func_rva": "0x581310",
+  "size": 331,
+  "markers": "Target.IsValid()"
+ },
+ {
+  "func_rva": "0x22e8680",
+  "size": 329,
+  "markers": "%.0lli;%.12lli;%.3lli;%.6lli;%.9lli;%s%lli.%.1s%s;%s%lli.%.2s%s;%s%lli.%.3s%s;%s%lli.%.4s%s"
+ },
+ {
+  "func_rva": "0x25eee80",
+  "size": 327,
+  "markers": "cmd.exe"
+ },
+ {
+  "func_rva": "0xda3698",
+  "size": 326,
+  "markers": "_MilitaryAccesses.IsEmpty();_NavalAccesses.IsEmpty();_OfferNavalAccesses.IsEmpty()"
+ },
+ {
+  "func_rva": "0xdf9670",
+  "size": 326,
+  "markers": "!Country.GetDiplomacyStatus().HasFaction()"
+ },
+ {
+  "func_rva": "0xb012c0",
+  "size": 325,
+  "markers": ".txt"
+ },
+ {
+  "func_rva": "0x1e16f0",
+  "size": 324,
+  "markers": "Tag.IsValid()"
+ },
+ {
+  "func_rva": "0x19fa570",
+  "size": 319,
+  "markers": "SubUnitDef.IsAir()"
+ },
+ {
+  "func_rva": "0x668cd0",
+  "size": 309,
+  "markers": "common/achievements.txt"
+ },
+ {
+  "func_rva": "0x2b6aa0",
+  "size": 307,
+  "markers": "PostingCountry.GetCountry().GetAI()->IsCommandsAllowed()"
+ },
+ {
+  "func_rva": "0xbbc560",
+  "size": 306,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x2554482",
+  "size": 306,
+  "markers": "%.0f"
+ },
+ {
+  "func_rva": "0x16e1240",
+  "size": 305,
+  "markers": "Group.IsCreated()"
+ },
+ {
+  "func_rva": "0x22e82e0",
+  "size": 302,
+  "markers": "%.0i;%.12i;%.3i;%.6i;%.9i;%s%i.%.1s%s;%s%i.%.2s%s;%s%i.%.3s%s;%s%i.%.4s%s"
+ },
+ {
+  "func_rva": "0x15e9d00",
+  "size": 298,
+  "markers": ".cache;.fixed.csv"
+ },
+ {
+  "func_rva": "0x14e9740",
+  "size": 297,
+  "markers": "State.IsValid()"
+ },
+ {
+  "func_rva": "0x19c4e30",
+  "size": 297,
+  "markers": "Resource.IsValid()"
+ },
+ {
+  "func_rva": "0x1456f70",
+  "size": 296,
+  "markers": "TargetArchetype.IsArchetype()"
+ },
+ {
+  "func_rva": "0x2b6be0",
+  "size": 292,
+  "markers": "PostingCountry.GetCountry().GetAI()->IsCommandsAllowed()"
+ },
+ {
+  "func_rva": "0x240b5c3",
+  "size": 287,
+  "markers": "kernel32.dll;tlhelp32.dll"
+ },
+ {
+  "func_rva": "0x15b22b0",
+  "size": 287,
+  "markers": "_Request._pVariant"
+ },
+ {
+  "func_rva": "0xf5ba60",
+  "size": 280,
+  "markers": "tech.daily"
+ },
+ {
+  "func_rva": "0x24ba1d0",
+  "size": 274,
+  "markers": ".xyz"
+ },
+ {
+  "func_rva": "0x10d95b0",
+  "size": 274,
+  "markers": "!SortedArmyIndices.IsEmpty()"
+ },
+ {
+  "func_rva": "0xcb52b0",
+  "size": 271,
+  "markers": "Variant.GetType().IsAir()"
+ },
+ {
+  "func_rva": "0x2016e0",
+  "size": 269,
+  "markers": "Tag.IsValid()"
+ },
+ {
+  "func_rva": "0xd17aa0",
+  "size": 269,
+  "markers": "adjacency.tick"
+ },
+ {
+  "func_rva": "0xd6adf0",
+  "size": 266,
+  "markers": "_IntelFromAlliesOverOthers.IsEmpty()"
+ },
+ {
+  "func_rva": "0x222b7b0",
+  "size": 265,
+  "markers": "%.14g"
+ },
+ {
+  "func_rva": "0x2138ce0",
+  "size": 259,
+  "markers": "D3D9.DLL"
+ },
+ {
+  "func_rva": "0x21ab723",
+  "size": 259,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0x250d980",
+  "size": 256,
+  "markers": "1.2.8"
+ },
+ {
+  "func_rva": "0x10bffb0",
+  "size": 254,
+  "markers": "!_Path.IsEmpty()"
+ },
+ {
+  "func_rva": "0x10c0270",
+  "size": 253,
+  "markers": "!_Path.IsEmpty()"
+ },
+ {
+  "func_rva": "0xbc2310",
+  "size": 245,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x25a3a13",
+  "size": 245,
+  "markers": "kernel32.dll"
+ },
+ {
+  "func_rva": "0x57c1d0",
+  "size": 245,
+  "markers": "%d.%d.%d.%d"
+ },
+ {
+  "func_rva": "0x19b2ad0",
+  "size": 245,
+  "markers": "equipment_designs.txt"
+ },
+ {
+  "func_rva": "0xbfd370",
+  "size": 243,
+  "markers": "_Country.GetCountry().IsHumanControlled()"
+ },
+ {
+  "func_rva": "0xd69a00",
+  "size": 243,
+  "markers": "_Owner.IsValid()"
+ },
+ {
+  "func_rva": "0x214e9f4",
+  "size": 241,
+  "markers": "a:b0,b:b1,x:b2,y:b3,back:b6,guide:b10,start:b7,leftstick:b8,rightstick:b9,leftshoulder:b4,rightshoulder:b5,dpup:h0.1,dpdown:h0.4,dpleft:h0.8,dpright:h0.2,leftx:a0,lefty:a1,rightx:a2,righty:a3,lefttrigger:a4,righttrigger:a5,"
+ },
+ {
+  "func_rva": "0x2dd7aa",
+  "size": 237,
+  "markers": "pb.@"
+ },
+ {
+  "func_rva": "0x1aa41f0",
+  "size": 232,
+  "markers": "Destination.GetTemplate().IsLand()"
+ },
+ {
+  "func_rva": "0x1ad5de0",
+  "size": 232,
+  "markers": "_RaidTarget.NeedsDetection()"
+ },
+ {
+  "func_rva": "0x21ab826",
+  "size": 232,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0xbbc3a0",
+  "size": 229,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbdf770",
+  "size": 227,
+  "markers": "scripted_gui.window"
+ },
+ {
+  "func_rva": "0x240a7f0",
+  "size": 220,
+  "markers": "psapi.dll"
+ },
+ {
+  "func_rva": "0xbc2c48",
+  "size": 218,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x22e88c0",
+  "size": 211,
+  "markers": "%llu.%.1s%s;%llu.%.2s%s;%llu.%.3s%s;%llu.%.4s%s"
+ },
+ {
+  "func_rva": "0x2557f70",
+  "size": 209,
+  "markers": "%.0f;%.1f;%.2f;%.3f;%.4f;%.5f;%.6f"
+ },
+ {
+  "func_rva": "0x227f730",
+  "size": 206,
+  "markers": "%.10g"
+ },
+ {
+  "func_rva": "0x227f800",
+  "size": 206,
+  "markers": "%.0E"
+ },
+ {
+  "func_rva": "0x21ae45c",
+  "size": 204,
+  "markers": "C:\\mnt\\external_libs2\\SDL\\SDL2-2.0.20\\src\\render\\opengles2\\SDL_render_gles2.c"
+ },
+ {
+  "func_rva": "0x20c4ca0",
+  "size": 196,
+  "markers": "_MarketEquipmentData.has_value()"
+ },
+ {
+  "func_rva": "0xcae6ef",
+  "size": 195,
+  "markers": "pProvince->GetTemplate().IsLand()"
+ },
+ {
+  "func_rva": "0x25577d0",
+  "size": 193,
+  "markers": "%.0f;%.1f;%.2f;%.3f;%.4f;%.5f;%.6f"
+ },
+ {
+  "func_rva": "0x25578a0",
+  "size": 193,
+  "markers": "%.0f;%.1f;%.2f;%.3f;%.4f;%.5f;%.6f"
+ },
+ {
+  "func_rva": "0xbfc6c2",
+  "size": 193,
+  "markers": "_Country.GetCountry().IsHumanControlled()"
+ },
+ {
+  "func_rva": "0x249bf90",
+  "size": 193,
+  "markers": "0123456789ABCDEF.scache"
+ },
+ {
+  "func_rva": "0xbc01b0",
+  "size": 191,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbc0cb0",
+  "size": 188,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbc5640",
+  "size": 186,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x21d61d0",
+  "size": 186,
+  "markers": "SDL_window%u-%8.8d.bmp"
+ },
+ {
+  "func_rva": "0x107b090",
+  "size": 183,
+  "markers": "!Unit.HasAssignment()"
+ },
+ {
+  "func_rva": "0x1a70490",
+  "size": 181,
+  "markers": "!_EquipmentPool.IsAnyNegative()"
+ },
+ {
+  "func_rva": "0xbc0bf0",
+  "size": 179,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x1410510",
+  "size": 178,
+  "markers": "logistics.daily"
+ },
+ {
+  "func_rva": "0x2138a40",
+  "size": 177,
+  "markers": "DXGI.DLL"
+ },
+ {
+  "func_rva": "0x25fab0",
+  "size": 177,
+  "markers": "map/terrain/lean1.tga;map/terrain/lean2.tga"
+ },
+ {
+  "func_rva": "0xdc5580",
+  "size": 173,
+  "markers": "_Regions.IsEmpty()"
+ },
+ {
+  "func_rva": "0x22e2280",
+  "size": 173,
+  "markers": "%d.%d.%d.%d"
+ },
+ {
+  "func_rva": "0x22e2330",
+  "size": 173,
+  "markers": "%04d.%02d.%02d.%02d"
+ },
+ {
+  "func_rva": "0x2181878",
+  "size": 169,
+  "markers": "d3d11.dll;dxgi.dll"
+ },
+ {
+  "func_rva": "0xbc5d30",
+  "size": 166,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x125e010",
+  "size": 165,
+  "markers": "C:\\mnt\\external_libs2\\boost_1_84_0\\boost/xpressive/basic_regex.hpp"
+ },
+ {
+  "func_rva": "0xbc44c0",
+  "size": 159,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbc4560",
+  "size": 159,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbc4600",
+  "size": 159,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbc46a0",
+  "size": 159,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xf75840",
+  "size": 155,
+  "markers": "theatre.daily_serial"
+ },
+ {
+  "func_rva": "0x131eb10",
+  "size": 154,
+  "markers": "gfx/posteffect_volumes.txt"
+ },
+ {
+  "func_rva": "0x2e4de0",
+  "size": 153,
+  "markers": "pe.@"
+ },
+ {
+  "func_rva": "0xbbe940",
+  "size": 151,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0xbbea20",
+  "size": 151,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x7560e0",
+  "size": 150,
+  "markers": "Subject.IsValid()"
+ },
+ {
+  "func_rva": "0x1a5678b",
+  "size": 150,
+  "markers": "wasd_camera.txt"
+ },
+ {
+  "func_rva": "0x1a56500",
+  "size": 147,
+  "markers": "wasd_camera.txt"
+ },
+ {
+  "func_rva": "0xcb8720",
+  "size": 146,
+  "markers": "Variant.GetType().IsAir()"
+ },
+ {
+  "func_rva": "0x22e8993",
+  "size": 145,
+  "markers": "%.3llu"
+ },
+ {
+  "func_rva": "0x255a8c0",
+  "size": 143,
+  "markers": "%.0f;%.1f;%.2f;%.3f;%.4f;%.5f;%.6f"
+ },
+ {
+  "func_rva": "0xad9ad0",
+  "size": 143,
+  "markers": "_DefaultCategory.has_value()"
+ },
+ {
+  "func_rva": "0x582e10",
+  "size": 142,
+  "markers": "Character.IsValid()"
+ },
+ {
+  "func_rva": "0x2138930",
+  "size": 142,
+  "markers": "D3D9.DLL"
+ },
+ {
+  "func_rva": "0x2226d30",
+  "size": 142,
+  "markers": "%.14g"
+ },
+ {
+  "func_rva": "0xbfc635",
+  "size": 141,
+  "markers": "_Country.GetCountry().IsHumanControlled()"
+ },
+ {
+  "func_rva": "0xbc55b0",
+  "size": 138,
+  "markers": "_Idler.CanUpdateGui()"
+ },
+ {
+  "func_rva": "0x1659450",
+  "size": 136,
+  "markers": "EquipmentType.IsAir()"
+ },
+ {
+  "func_rva": "0x2190d50",
+  "size": 133,
+  "markers": "vulkan-1.dll"
+ },
+ {
+  "func_rva": "0x165b820",
+  "size": 131,
+  "markers": "SubUnitDef.IsAir()"
+ },
+ {
+  "func_rva": "0xad9bfa",
+  "size": 130,
+  "markers": "_DefaultCategory.has_value()"
+ },
+ {
+  "func_rva": "0x2557ee0",
+  "size": 129,
+  "markers": "%.3f"
+ },
+ {
+  "func_rva": "0x15b64a0",
+  "size": 126,
+  "markers": "_DivisionsInTransfer.IsEmpty()"
+ },
+ {
+  "func_rva": "0x1c06d00",
+  "size": 123,
+  "markers": "_CurrentlyEdited.IsValid()"
+ },
+ {
+  "func_rva": "0x1a62910",
+  "size": 122,
+  "markers": "!_HighlightTargets.IsEmpty()"
+ },
+ {
+  "func_rva": "0x2e47e0",
+  "size": 120,
+  "markers": "pb.@"
+ },
+ {
+  "func_rva": "0x756200",
+  "size": 120,
+  "markers": "Subject.IsValid()"
+ },
+ {
+  "func_rva": "0x218acc7",
+  "size": 118,
+  "markers": "imm32.dll"
+ },
+ {
+  "func_rva": "0xf1c450",
+  "size": 114,
+  "markers": "navymanager.daily"
+ },
+ {
+  "func_rva": "0x2557750",
+  "size": 114,
+  "markers": "%.3f"
+ },
+ {
+  "func_rva": "0x2192670",
+  "size": 104,
+  "markers": "DSOUND.DLL"
+ },
+ {
+  "func_rva": "0x215274b",
+  "size": 97,
+  "markers": "0x%.4x/0x%.4x"
+ },
+ {
+  "func_rva": "0x21c4d79",
+  "size": 94,
+  "markers": "%d.%d"
+ },
+ {
+  "func_rva": "0x229dfb0",
+  "size": 92,
+  "markers": ".asset"
+ },
+ {
+  "func_rva": "0x2dd897",
+  "size": 91,
+  "markers": "pb.@"
+ },
+ {
+  "func_rva": "0x20dd790",
+  "size": 89,
+  "markers": "CAICore.SubScheduledDailyUpdate"
+ },
+ {
+  "func_rva": "0x125e7a0",
+  "size": 85,
+  "markers": "C:\\mnt\\external_libs2\\boost_1_84_0\\boost/xpressive/detail/dynamic/matchable.hpp"
+ },
+ {
+  "func_rva": "0x219b220",
+  "size": 77,
+  "markers": "combase.dll"
+ },
+ {
+  "func_rva": "0x22a0cc0",
+  "size": 73,
+  "markers": "continue_game.json"
+ },
+ {
+  "func_rva": "0x250f47e",
+  "size": 71,
+  "markers": "1.2.8"
+ },
+ {
+  "func_rva": "0x20dd740",
+  "size": 68,
+  "markers": "CAICore.DailyUpdate"
+ },
+ {
+  "func_rva": "0x20dd7f0",
+  "size": 68,
+  "markers": "CAICore.HourlyUpdate"
+ },
+ {
+  "func_rva": "0x20dd840",
+  "size": 68,
+  "markers": "CAICore.MonthlyUpdate"
+ },
+ {
+  "func_rva": "0x20ddbf0",
+  "size": 68,
+  "markers": "CAICore.UpdateAIRoles"
+ },
+ {
+  "func_rva": "0x20ddc40",
+  "size": 68,
+  "markers": "CAICore.WeeklyUpdate"
+ },
+ {
+  "func_rva": "0x20ddc90",
+  "size": 68,
+  "markers": "CAICore.YearlyUpdate"
+ },
+ {
+  "func_rva": "0x20de0f0",
+  "size": 68,
+  "markers": "Module.DailyUpdate"
+ },
+ {
+  "func_rva": "0x20de2f0",
+  "size": 68,
+  "markers": "Module.HourlyUpdate"
+ },
+ {
+  "func_rva": "0x20de340",
+  "size": 68,
+  "markers": "Module.MonthlyUpdate"
+ },
+ {
+  "func_rva": "0x20de390",
+  "size": 68,
+  "markers": "Module.Update"
+ },
+ {
+  "func_rva": "0x20de3e0",
+  "size": 68,
+  "markers": "Module.UpdateAIRoles"
+ },
+ {
+  "func_rva": "0x20de650",
+  "size": 68,
+  "markers": "Module.WeeklyUpdate"
+ },
+ {
+  "func_rva": "0x20de6a0",
+  "size": 68,
+  "markers": "Module.YearlyUpdate"
+ },
+ {
+  "func_rva": "0x225cff3",
+  "size": 58,
+  "markers": "%.*s%%d%s"
+ },
+ {
+  "func_rva": "0x119980",
+  "size": 54,
+  "markers": "Audio.Debug.LevelsSampleRate"
+ },
+ {
+  "func_rva": "0xd23320",
+  "size": 45,
+  "markers": "flag_manager.daily"
+ },
+ {
+  "func_rva": "0x1580b80",
+  "size": 33,
+  "markers": "bookmark_playthrough.txt"
+ }
+]

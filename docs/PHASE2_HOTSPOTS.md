@@ -1,0 +1,51 @@
+# Phase 2 进度：热点函数发现（2026-12-26）
+
+目标二进制：`hoi4.exe` 1.20.2.1，`TimeDateStamp=0x6B201DE4`，`SizeOfImage=0x038B5000`。
+
+## 方法
+
+1. 二进制带完整 RTTI（21,515 个 `.?AV` 名称）和 `.pdata` 异常表（可精确划出每个函数边界）。
+2. `.rdata/.data` 中存在大量 `Namespace.Method` 形式的 profiler 标记字符串（26,173 条），
+   通过扫描 `.text` 中 `lea reg,[rip+disp32]` 对这些字符串的引用，可把标记映射回具体函数。
+3. 目前已把 576 个带标记引用的函数写入 `research/profiled_functions.json`（含函数 RVA、大小、全部标记）。
+
+复现脚本：
+- `research/rtti_strings.py`：RTTI 名称扫描
+- `research/xrefs.py`：`CAICore.*` / `Module.*` 标记 → 函数边界（含 `.pdata` 查找）
+- `research/map_markers.py`：全量标记 → 函数映射
+
+## 首批候选（RVA 为相对 `ImageBase=0x140000000`）
+
+| RVA | 大小 | 主要标记 | 备注 |
+|---|---:|---|---|
+| `0x1eb200` | 6009 | `gamestate.daily`, `country.daily_parallel`, `country.post_daily_parallel`, `daily.occupation_update`, `daily.strategic_region_update`, `state.daily_parallel`, `states.daily`, `tech_share.daily` | 日结入口；已经含 parallel 路径，是重点分析对象 |
+| `0x7307f0` | 2915 | `country.daily`, `army.daily`, `fleets.daily`, `railway_guns.daily`, `trade_influence.daily`, `country.queued_events` | 国家/军队日更 |
+| `0xbff440` | 2913 | `politics.daily` | 政治日更 |
+| `0xedd490` | 2315 | `production.daily_serial` | 名称即 `_serial`，优先候选 |
+| `0xda4700` | 2028 | `diplomacy.daily` | 外交日更 |
+| `0xd19050` | 1308 | `resources.daily` | 资源日更 |
+| `0xcb1100` | 1100 | `airmanager.daily` | 空军管理 |
+| `0xc6ca90` | 712 | `leaders.daily` | 将领 |
+| `0x1414180` | 551 | `logistics.postdailythreaded` | 已名为 threaded |
+| `0x723f00` | 9015 | `country.calc_modifier` | 大函数，修饰符重算 |
+| `0x6b0740` | 2518 | `focusweight.daily` | AI 国策权重 |
+| `0x2e96f0` | 2335 | `nationalfocus.daily` | 国策 |
+| `0x1f3890` | 6424 | `gamestate.yearly` | 年结 |
+| `0x1f9910` | 1716 | `gamestate.monthly` | 月结 |
+| `0x1f55f0` | 4834 | `gamestate.hourly` | 时更 |
+| `0x2089c0` | 896 | `gamestate.weekly` | 周更 |
+| `0x1faa30` | 606 | `CGameState.ProcessDeferredTargetedDecisions` | 国策/事件延迟目标 |
+| `0x20dd740` 等 | 68 | `CAICore.DailyUpdate` 等包装 | 仅 profiler scope + 调用真实实现 |
+| `0x20dd890` | 859 | `CAICore.update_parallel` | AI 并行调度已有实现 |
+
+## 关键判断
+
+- 引擎**已经**大量使用 `PdxParallelFor`（RTTI 中可见 `DailyUpdate@CGameState`、`DoAIHourlyUpdates`、`DoCountryHourlyUpdates`、`ProcessAIHourlyUpdate` 等 lambda 名称），并已有 `daily_parallel` / `post_daily_parallel` / `postdailythreaded` 路径。
+- 因此 Phase 2 不应假设"全部串行"；需要先通过采样确认哪些标记耗时最多、哪些函数在主线程上仍然串行，再挑 1 个低风险函数做并行化试点。
+- 候选试点优先级：`production.daily_serial`（名字明确为 serial）→ `country.calc_modifier` → `focusweight.daily` → `gamestate.yearly/monthly`。
+
+## 下一步
+
+1. 给 v0.1 底座加"只读计时钩子"（进入/退出记录 TSC，写 `hoi4_mt_profile.log`），不改任何游戏状态。
+2. 用真实存档跑 1936 一局 30 天 + 一次大战，按标记汇总耗时与调用次数。
+3. 选一个热点做并行化试点；必须先通过影子校验（原/新结果逐项对比）与固定种子 30 天存档一致性，才允许默认开启。

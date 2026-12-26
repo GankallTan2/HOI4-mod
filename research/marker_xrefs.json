@@ -1,0 +1,128 @@
+[
+ {
+  "name": "tweakergui_assets.zip",
+  "xref": 34533818,
+  "func": 34533584,
+  "end": 34534050
+ },
+ {
+  "name": "ApplicationUtils.Update",
+  "xref": 1152906,
+  "func": null,
+  "end": null
+ },
+ {
+  "name": "tweakergui_assets.zip",
+  "xref": 34533888,
+  "func": 34533584,
+  "end": 34534050
+ },
+ {
+  "name": "ApplicationUtils.Update",
+  "xref": 34644281,
+  "func": 34637920,
+  "end": 34644652
+ },
+ {
+  "name": "dlc_load.json",
+  "xref": 34497335,
+  "func": 34497296,
+  "end": 34497837
+ },
+ {
+  "name": "CAICore.DailyUpdate",
+  "xref": 34461519,
+  "func": 34461504,
+  "end": 34461572
+ },
+ {
+  "name": "CAICore.SubScheduledDailyUpdate",
+  "xref": 34461605,
+  "func": 34461584,
+  "end": 34461673
+ },
+ {
+  "name": "CAICore.HourlyUpdate",
+  "xref": 34461695,
+  "func": 34461680,
+  "end": 34461748
+ },
+ {
+  "name": "CAICore.MonthlyUpdate",
+  "xref": 34461775,
+  "func": 34461760,
+  "end": 34461828
+ },
+ {
+  "name": "CAICore.update_parallel",
+  "xref": 34461859,
+  "func": 34461840,
+  "end": 34462699
+ },
+ {
+  "name": "CAICore.UpdateAIRoles",
+  "xref": 34462719,
+  "func": 34462704,
+  "end": 34462772
+ },
+ {
+  "name": "CAICore.WeeklyUpdate",
+  "xref": 34462799,
+  "func": 34462784,
+  "end": 34462852
+ },
+ {
+  "name": "CAICore.YearlyUpdate",
+  "xref": 34462879,
+  "func": 34462864,
+  "end": 34462932
+ },
+ {
+  "name": "Module.DailyUpdate",
+  "xref": 34463999,
+  "func": 34463984,
+  "end": 34464052
+ },
+ {
+  "name": "Module.HourlyUpdate",
+  "xref": 34464511,
+  "func": 34464496,
+  "end": 34464564
+ },
+ {
+  "name": "Module.MonthlyUpdate",
+  "xref": 34464591,
+  "func": 34464576,
+  "end": 34464644
+ },
+ {
+  "name": "Module.Update",
+  "xref": 34464671,
+  "func": 34464656,
+  "end": 34464724
+ },
+ {
+  "name": "Module.UpdateAIRoles",
+  "xref": 34464751,
+  "func": 34464736,
+  "end": 34464804
+ },
+ {
+  "name": "Module.WeeklyUpdate",
+  "xref": 34465375,
+  "func": 34465360,
+  "end": 34465428
+ },
+ {
+  "name": "Module.YearlyUpdate",
+  "xref": 34465455,
+  "func": 34465440,
+  "end": 34465508
+ },
+ {
+  "name": "tweakergui_assets.zip",
+  "xref": 34533923,
+  "func": 34533584,
+  "end": 34534050
+ }
+]

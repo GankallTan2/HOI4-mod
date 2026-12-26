@@ -8,3 +8,5 @@ build/
 .vs/
 hoi4_mt_test.ini
 __pycache__/
+
+research/rtti_of_interest.json

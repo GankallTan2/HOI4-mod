@@ -1,0 +1,10 @@
+build/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+.vs/
+hoi4_mt_test.ini
+__pycache__/

@@ -144,3 +144,60 @@
 
 1. **审计 UpdateUnits 内部 95 个直接调用的业务子函数**（重点 `0x707200`/`0x714dc0`/`0x740b10`/`0xc09f10`）是否会写跨国家的共享统计池/装备池。
 2. 确认干净后写第一个并行原型：只替换 `0x1EFB02` 国家循环，保留串行回退 + 逐字节对拍。
+
+---
+
+## gamestate.hourly 真实调用图重扫（2026-12-27 三轮）
+
+> **背景**：前两轮对 `0x7612E0`（"UpdateUnits"）的分析建立在错误边界上（`.pdata` 的 SEH 范围 ≠ 函数）。本轮从真正的 `gamestate.hourly`（`0x1f55f0`）出发重扫。
+
+### 真实函数边界（`.pdata` 校准）
+
+| 函数 | 真实边界 | 大小 | profiler 标记 |
+|---|---:|---:|---|
+| `gamestate.hourly` | `0x1f55f0 .. 0x1f68d2` | 4834 B | `gamestate.hourly` ✅ |
+| per-country hourly 更新 | `0x746620`（独立函数，序言 `mov [rsp+8],rbx`） | ~1900 B | 无 |
+| 大函数（unit 更新核心） | `0x74f4b0 .. 0x754339` | 20105 B | 无 |
+
+### 关键结论：真正的国家循环在 `gamestate.hourly` 体内
+
+`gamestate.hourly` 函数体末尾（`0x1f66a5..0x1f66de`）有一个**串行的 per-country 循环**：
+
+```
+0x1f66a5  mov ebx, 1                ; i = 1（跳过 index 0）
+0x1f66aa  cmp [rsi+0x31c], ebx      ; rsi = gamestate，[rsi+0x31c] = 国家数
+0x1f66b0  jle 0x1f66e0              ; <= 1 则跳过
+0x1f66c0  mov rcx, [rsi+0x310]      ; 国家数组
+0x1f66c9  mov rcx, [rcx+rdi]        ; country = arr[i]
+0x1f66cd  call 0x746620             ; 对每个国家调用（rcx=country, edx=flag）
+0x1f66d2  inc ebx
+0x1f66d4  lea rdi, [rdi+8]
+0x1f66d8  cmp ebx, [rsi+0x31c]
+0x1f66de  jl  0x1f66c0
+```
+
+**这才是并行化的真正目标**——之前的 `0x1EFB02`/`0x7612E0` 都是误判。
+
+### per-country 函数 `0x746620` 内部（按 flag 位分流）
+
+`0x746620` 根据 `edx`（flag）的位分流调用：
+- bit 0 (`test dl,1`) → `call 0x75dca0`
+- bit 6 (`shr eax,6; test al,1`) → `call 0x752680`（即 20105 B 大函数 `0x74f4b0` 内部点）
+- bit 1 (`shr eax,1`) → profiler 块 + `call 0x721f00`、`0xee57c0`、`0x5a48b0`、`0x5a0180` 等
+
+### gamestate.hourly 直接调用（42 个去重后，>500B 的重点子函数）
+
+| 函数 | 大小 | 说明 |
+|---|---:|---|
+| `0x128680` | 7412 B | 资源/文件加载器（标记 `.dds;.gfx;.gui;.txt;.yml`），非游戏逻辑 |
+| `0xf47df0` | 8853 B | 待审计 |
+| `0xfa2670` | 5329 B | 待审计 |
+| `0xc3a2d0` | 1878 B | 待审计 |
+| `0x2554b00` | 1404 B | profiler/日志辅助 |
+| `0xc0a530` | 1417 B | 待审计 |
+| `0xc120e0` | 1280 B | 待审计 |
+
+### 下一步
+
+1. 审计 `0x746620` 及其子函数（`0x75dca0`/`0x752680`/`0x721f00` 等）是否写跨国家共享池。
+2. 若干净，并行化目标锁定为 `0x1f66a5` 国家循环（比之前误判的 `0x1EFB02` 更准确）。

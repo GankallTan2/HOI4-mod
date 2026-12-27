@@ -121,7 +121,8 @@ DWORD WINAPI init_thread(LPVOID) {
 
   if (cfg.sampling) {
     g_sampler.start(g_main_thread_id.load(), reinterpret_cast<uintptr_t>(self),
-                    dir + L"\\hoi4_mt_profile.csv", cfg.sample_interval_ms, cfg.profile_flush_ms);
+                    dir + L"\\hoi4_mt_profile.csv", cfg.sample_interval_ms, cfg.profile_flush_ms,
+                    cfg.stack_walk);
     char sline[160];
     std::snprintf(sline, sizeof(sline), "sampler started main_tid=%lu interval=%dms flush=%dms -> hoi4_mt_profile.csv",
                   static_cast<unsigned long>(g_main_thread_id.load()), cfg.sample_interval_ms,

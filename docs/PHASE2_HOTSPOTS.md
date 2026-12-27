@@ -57,3 +57,11 @@
 3. 游戏目录会出现 `hoi4_mt.log` 与 `hoi4_mt_profile.csv`。
 4. 运行 `python tools/profile_report.py "<游戏目录>\hoi4_mt_profile.csv"` 得到按函数汇总的采样占比表。
 5. 注意：采样器只读取主线程 RIP，不修改任何游戏状态；只会带来极小的 Suspend/Resume 开销。
+
+
+## 首次实测（2026-12-27，v0.2.0 叶子采样）
+
+- 对局：KR，1946 年存档，游戏内时间高速推进；采样约 2h19m，共 563,362 个有效样本，失败 0。
+- 归因：6121 个函数；10.9% 样本不在 .pdata 函数边界内。
+- 结论：Top 叶子几乎全是渲染/UI/特效（模型挂点 `has no attachment node named`、FX/粒子、地图界面等），占用主线程绝大多数时间；带 profiler 标记的函数仅占 0.2%（`interface.tick`、`adjacency.tick`、`gamestate.hourly`、`country.calc_modifier`、`production.daily_serial` 等零星出现）。
+- 含义：主线程瓶颈首先是渲染/UI 而非日结逻辑；仅凭叶子 RIP 无法把耗时归到 `gamestate.daily` 等父阶段，需要包含式调用栈。v0.3.0 已加入 x64 栈回溯（`RtlVirtualUnwind`）输出 `hoi4_mt_profile.csv_incl.csv`，待下一轮实测。

@@ -83,7 +83,7 @@ int main() {
     const std::wstring csv = std::wstring(tmp) + L"hoi4_mt_test_profile.csv";
     DeleteFileW(csv.c_str());
     mt::Sampler s;
-    s.start(GetCurrentThreadId(), reinterpret_cast<uintptr_t>(GetModuleHandleW(nullptr)), csv, 5, 1000);
+    s.start(GetCurrentThreadId(), reinterpret_cast<uintptr_t>(GetModuleHandleW(nullptr)), csv, 5, 1000, true);
     volatile unsigned long long spin = 1;
     const ULONGLONG t0 = GetTickCount64();
     while (GetTickCount64() - t0 < 400) spin = spin * 1664525ull + 1013904223ull;

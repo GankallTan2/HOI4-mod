@@ -64,25 +64,41 @@ def main():
     total = 0
     unattributed = 0
     with open(args.csv, encoding="utf-8") as f:
-        for row in csv.DictReader(f):
-            rva = int(row["rva"], 16)
+        first = f.readline().strip()
+        incl = False
+        if first.startswith("#total="):
+            incl = True
+            total = int(first.split("=", 1)[1])
+            header = f.readline().strip().split(",")
+        else:
+            header = first.split(",")
+        for vals in csv.reader(f):
+            if len(vals) < 2:
+                continue
+            row = dict(zip(header, vals))
+            rva = int(row.get("func_rva", row.get("rva")), 16)
             cnt = int(row["count"])
-            total += cnt
-            i = bisect.bisect_right(starts, rva) - 1
-            if i >= 0 and funcs[i][0] <= rva < funcs[i][1]:
-                per_func[funcs[i][0]] = per_func.get(funcs[i][0], 0) + cnt
+            if not incl:
+                total += cnt
+            if incl:
+                per_func[rva] = per_func.get(rva, 0) + cnt
             else:
-                unattributed += cnt
+                i = bisect.bisect_right(starts, rva) - 1
+                if i >= 0 and funcs[i][0] <= rva < funcs[i][1]:
+                    per_func[funcs[i][0]] = per_func.get(funcs[i][0], 0) + cnt
+                else:
+                    unattributed += cnt
 
     if total == 0:
         sys.exit("no samples in csv (profiler not active or game too short)")
 
     lines = []
-    lines.append(f"samples total={total} functions={len(per_func)} unattributed={unattributed} ({unattributed/total*100:.1f}%)")
+    mode = "inclusive (stack frames)" if incl else "leaf (RIP)"
+    lines.append(f"mode={mode} samples total={total} functions={len(per_func)} unattributed={unattributed} ({unattributed/total*100:.1f}%)")
     lines.append(f"{'%':>6} {'samples':>8} {'func_rva':>10} {'size':>6}  markers")
     for fb, cnt in sorted(per_func.items(), key=lambda kv: -kv[1])[: args.top]:
         i = bisect.bisect_right(starts, fb) - 1
-        size = funcs[i][1] - fb if i >= 0 else 0
+        size = (funcs[i][1] - funcs[i][0]) if (i >= 0 and funcs[i][0] == fb) else (funcs[i][1] - fb if i >= 0 and funcs[i][0] <= fb < funcs[i][1] else 0)
         ms = labels.get(fb, [])
         pretty = ", ".join(m for m in ms if m and not m.startswith("."))[:150]
         lines.append(f"{cnt/total*100:5.1f}% {cnt:8d} 0x{fb:08X} {size:6d}  {pretty}")

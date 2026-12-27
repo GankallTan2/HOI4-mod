@@ -15,6 +15,8 @@ struct Config {
   bool sampling = true;
   int sample_interval_ms = 10;
   int profile_flush_ms = 10000;
+  // x64 stack walk via RtlVirtualUnwind (inclusive attribution)
+  bool stack_walk = true;
 };
 
 Config load_config(const std::wstring& path);

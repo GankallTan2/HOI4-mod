@@ -65,6 +65,8 @@ Config load_config(const std::wstring& path) {
         cfg.sample_interval_ms = std::clamp(std::stoi(val), 1, 1000);
       } else if (key == "profileflushms") {
         cfg.profile_flush_ms = std::clamp(std::stoi(val), 1000, 600000);
+      } else if (key == "stackwalk") {
+        cfg.stack_walk = !(val == "0" || lower(val) == "false");
       }
     } catch (...) {
       // ignore malformed value

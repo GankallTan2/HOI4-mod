@@ -65,3 +65,31 @@
 - 归因：6121 个函数；10.9% 样本不在 .pdata 函数边界内。
 - 结论：Top 叶子几乎全是渲染/UI/特效（模型挂点 `has no attachment node named`、FX/粒子、地图界面等），占用主线程绝大多数时间；带 profiler 标记的函数仅占 0.2%（`interface.tick`、`adjacency.tick`、`gamestate.hourly`、`country.calc_modifier`、`production.daily_serial` 等零星出现）。
 - 含义：主线程瓶颈首先是渲染/UI 而非日结逻辑；仅凭叶子 RIP 无法把耗时归到 `gamestate.daily` 等父阶段，需要包含式调用栈。v0.3.0 已加入 x64 栈回溯（`RtlVirtualUnwind`）输出 `hoi4_mt_profile.csv_incl.csv`，待下一轮实测。
+
+## 反向核查：`0x7612E0`（UpdateUnits）是否真并行（2026-12-27）
+
+结论：**不并行**。`0x1EEBB0` 虽带有 `hourly_parallel` 的 profiler 标记字符串，但它是主线程独占、按国家串行执行。
+
+### 调用链与循环
+- `gamestate.hourly` `0x1F55F0` → `call 0x1EEBB0`（`0x1F6363`）。
+- `0x1EEBB0`（4972 B；引用标记 `preHourlyUpdate` / `hourly_parallel` / `hourlyUpdateUnits` / `HourlyCountryComponentUpdate` / `countryHourlyUpdateOnlyChangeSafePrivateAndCache` / `postHourlyUpdate`）在 `0x1EFB02..0x1EFBC6` 有普通 for 循环：
+  - `r12` 下标，`r13 = [rdi+0x31C]` 国家数，`[rdi+0x310]` 国家对象数组。
+  - 循环体：取 `country=[arr+r12*8]` → `[country+0x484] <= 0` 则跳过 → `call 0x7612E0`（UpdateUnits）→ `call 0x75FC00` → 可选调试段 → `inc r12; cmp r12,r13; jl`。
+  - 无锁/原子/任务派发/线程等待。
+- `0x7612E0` 只此一个调用点（`0x1EFB1A`）。自身 59 个 call：54 个直接调用（6 处 gamestate 断言、条件变量辅助、若干子函数），5 个虚调用（vtable `+0x90`/`+0xF8`/`+0x10`，对象虚方法，不是调度器）。无 `CreateThread`/`Wait*`/`ReleaseSemaphore`/`SetEvent`。
+
+### 线程断言位置
+1. **主线程断言（父函数 `0x1EEBB0`）**
+   - 字符串 `ThreadIsMainThread() && "Should not be called in a thread"` RVA `0x27A1C08`（VA `0x1427A1C08`）。
+   - 检查：`0x1EEE04` 通过后，`0x1EEE16 call 0x142561120`（`ThreadIsMainThread()`，读全局对象 `+0x20` 字节；全引擎 101 个调用点），失败走到 `0x1EEE49` 组装断言、`0x1EEE64 int3`。
+   - 也就是说整段 hourly（含 UpdateUnits 循环）被强制只能在主线程跑。
+2. **gamestate 访问断言（`0x7612E0` 内 6 处，已内联）**
+   - 字符串 `_ThreadForbidCount == 0 && "Current thread is forbidden to access gamestate"` RVA `0x279E0C0`，全引擎 6529 处引用。
+   - UpdateUnits 中的引用点：`0x76188D`、`0x7619E8`、`0x761B35`、`0x761C5F`、`0x761DDC`、`0x761EED`。
+   - 判定：`mov rax, gs:[0x58]` → `rdi = [rax + r13*8]`（`r13` 来自 TLS 索引全局 VA `0x1436A4458`，`0x7617A6` 处加载）→ `cmp dword ptr [r15 + rdi], 0`（`r15 = 0x10`，`0x761792`）。
+   - 即 `_ThreadForbidCount` 位于线程 TLS 块 **+0x10**；非 0 时走断言失败路径（`call 0x1425550C0` 后 `int3`，如 `0x7618A5`）。
+   - 同一块 `+0x20E8`（`r12`）是初始化标志：为 0 时 `call 0x1425AA9F0` 惰性初始化（`0x761851`）。
+
+### 对并行化的含义
+- 要在 `0x1EFB02` 的国家循环上做并行，必须避开两重检查：一是 `0x1EEBB0` 的主线程断言（它整个函数都应在主线程跑，说明不能简单把 `0x1EEBB0` 丢到 worker）；二是 `UpdateUnits` 里的 `_ThreadForbidCount==0`（TLS+0x10）——worker 若按引擎约定设置 forbid 计数会被这些断言打断。
+- 下一步应先做 `0x7612E0` 的共享状态依赖分析（哪些写入是 per-country、哪些写全局装备池/统计），再决定是拆循环+影子归约，还是换更低风险的热点。
